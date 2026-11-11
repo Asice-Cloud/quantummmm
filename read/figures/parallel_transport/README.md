@@ -2,13 +2,15 @@
 
 ![耦合闭环、平行输运与终点标架](parallel_transport_frame.png)
 
-[汇报用 PDF](parallel_transport_frame.pdf) · [矢量 SVG](parallel_transport_frame.svg) · [绘图代码](../../code/plot_parallel_transport_frame.py)
+[PDF](parallel_transport_frame.pdf) · [矢量 SVG](parallel_transport_frame.svg) · [绘图代码](../../code/plot_parallel_transport_frame.py)
 
 这张图根据当前 PRB 111 三段协议的显式几何公式绘制，不是动力学模拟。它展示的是我们低能约化采用的理想强耦合参考空间；非零 $E_1,t_1$ 在该空间内的领先动态演化另由 $D_1,D_2,D_3$ 描述，完整五模的投影修正和泄漏没有在图中画出。
 
+这两张图说明几何路径与投影，不依赖沿路径采用哪一种速度。当前相位推导的时间安排见[完整正文](../../../dynamic/phase_control_derivation.md)，基底的构造见[模型文档](../../dynamics.md#sec-2)。
+
 ## 三个面板分别表示什么？
 
-**A：实际控制路径。** 坐标是 $(d,u_2,u_3)/C$，按 $A_0\to A_1\to A_2\to A_0$ 变化。因为原余弦脉冲满足 $a+b=1$，每段在这三个控制坐标中是直线；沿线的速度随时间变化。$u_1=(\eta/C)u_2$ 始终联动，两根纳米线的超导相位差保持 $\pi$。它不是 Majorana 在器件中的实空间轨迹。
+**A：实际控制路径。** 坐标是 $(d,u_2,u_3)/C$，按 $A_0\to A_1\to A_2\to A_0$ 变化。本联动路径满足 $a+b=1$，每段在这三个控制坐标中是直线；沿线的速度由时间安排决定。$u_1=(\eta/C)u_2$ 始终联动，两根纳米线的超导相位差保持 $\pi$。它不是 Majorana 在器件中的实空间轨迹。
 
 **B：归一化后的方向与标架。** 在 $(\gamma_b,\gamma_2,\gamma_3)$ 的系数空间中，定义
 
@@ -35,9 +37,9 @@ $$
 | II | $(0,b,-a)/q$ | $(-1,0,0)$ | $(0,a,b)/q$ |
 | III | $(a,0,-b)/q$ | $(-b,0,-a)/q$ | $(0,1,0)$ |
 
-这里 $a=(1-\cos\pi s)/2,b=1-a,q=\sqrt{a^2+b^2}$，各段 $s\in[0,1]$。各段端点处标架连续。球面路径包围有向立体角 $-\pi/2$。
+这里 $a=u,b=1-u,q=\sqrt{a^2+b^2}$，各段 $u\in[0,1]$。原图用 $a=(1-\cos\pi s)/2$ 安排取样；改为常 $\delta$ 速度不改变路径和上述方向公式。各段端点处标架连续。球面路径包围有向立体角 $-\pi/2$。
 
-**C：在同一个起终点平面上比较。** $T=3\tau$ 时，强耦合方向回到原来的 $\gamma_b$，但两个随动方向为
+**C：在同一个起终点平面上比较。** 一圈结束时，强耦合方向回到原来的 $\gamma_b$，但两个随动方向为
 
 $$
 \widetilde\gamma_2(0)=\gamma_2,\quad
@@ -71,7 +73,7 @@ $$
 
 ![弱耦合的投影与低能动态作用](weak_coupling_projection.png)
 
-[汇报用 PDF](weak_coupling_projection.pdf) · [矢量 SVG](weak_coupling_projection.svg) · [绘图代码](../../code/plot_weak_coupling_projection.py)
+[PDF](weak_coupling_projection.pdf) · [矢量 SVG](weak_coupling_projection.svg) · [绘图代码](../../code/plot_weak_coupling_projection.py)
 
 这张配套图解释前一张几何图没有画出的弱耦合。取 $e=E_1$、$\eta=|t_1|_{\max}$，原弱项为
 
@@ -125,7 +127,7 @@ $Z$ 项单独作用会使两个逻辑基态积累不同相位；$Y$ 项单独作
 | II | $eb/q$ | $\eta b$ | $ea/q$ |
 | III | $0$ | $0$ | $e$ |
 
-曲线使用 $\eta/e=1$，以 $e$ 归一化，仅绘制这张表中的显式函数。其中 $g=a/q$，因此立刻还原汇报中的
+曲线使用 $\eta/e=1$，以 $e$ 归一化，仅绘制这张表中的显式函数。其中 $g=a/q$，因此立刻还原动力学主线中的
 
 $$
 h_{\rm I}=\frac{\eta a^2-eb}{q}Z,\qquad

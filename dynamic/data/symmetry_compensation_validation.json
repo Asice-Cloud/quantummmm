@@ -1,0 +1,288 @@
+{
+  "units": "E1=1; time=hbar/E1",
+  "scope": "One nominal full-model check; no noise or calibration errors",
+  "correction_count": 4,
+  "correction_exponent_angle": 0.19634954084936207,
+  "correction_a": 0.1984884583555498,
+  "correction_b": 1.4695810590417009,
+  "start_wait": 1.9634954084936211,
+  "original_gamma": 11.388273369263,
+  "phase_integer": 3,
+  "target": "D=-I; physical U=-B, equivalent to ideal single braid modulo phase",
+  "algebra": {
+    "pure_Z_loop_error": 8.013872507203532e-16,
+    "third_stage_conjugation_error": 2.9086758186433144e-15,
+    "complete_low_matrix_error": 4.436366009624425e-15
+  },
+  "baseline_regression": {
+    "matrix_error": 4.2500725161431774e-17,
+    "final_leakage": 6.938893903907228e-18,
+    "duration": 0.0
+  },
+  "nominal": {
+    "C_over_E1": 100.0,
+    "eta_over_E1": 1.0,
+    "delta": 0.10050378152592121,
+    "helper_index": 2,
+    "delta_h": 0.10050378152592121,
+    "first_duration": 2.4505861765247765,
+    "third_duration": 3.9269908169872414,
+    "actual_E_factor": 1.0,
+    "actual_eta_factor": 1.0,
+    "actual_clock_factor": 1.0,
+    "loops": true,
+    "duration": 142.28888410606967,
+    "ah": 1.3164891688078662,
+    "bh": 0.910113838638096,
+    "Th": 8.855675054318475,
+    "T2": 8.855675054318475,
+    "matrix_error": 0.004339080409090075,
+    "embedding_error": 0.00572616782326155,
+    "projection_matrix_error": 0.004339080406710157,
+    "low_target_error": 2.544875180659289e-12,
+    "final_leakage": 1.3974750394226457e-05,
+    "peak_reference_occupation": 9.946092350576355e-05,
+    "peak_spectral_leakage": 4.279157976802313e-05,
+    "peak_speed_scale": 0.009064939198463334,
+    "minimum_full_aux_gap": 139.4213562373095,
+    "control_jump": 0.0,
+    "linkage_residual": 1.1102230246251565e-16,
+    "full_unitarity_error": 3.858786452865012e-08,
+    "low_unitarity_error": 1.607225329955713e-12,
+    "nfev": 82985,
+    "diagnostic_samples": 83488,
+    "checkpoints": [
+      {
+        "name": "hold_start",
+        "end_time": 1.9634954084936211,
+        "matrix_error": 7.114095687477469e-15,
+        "leakage": 0.0
+      },
+      {
+        "name": "I",
+        "end_time": 4.414081585018396,
+        "matrix_error": 2.3057617711137625e-05,
+        "leakage": 2.5367934313035223e-05
+      },
+      {
+        "name": "holdzb",
+        "end_time": 5.324195423656492,
+        "matrix_error": 2.9185523211671074e-05,
+        "leakage": 2.5477033994077427e-05
+      },
+      {
+        "name": "go",
+        "end_time": 14.179870477974958,
+        "matrix_error": 0.0003960813148293749,
+        "leakage": 7.713818391609414e-07
+      },
+      {
+        "name": "holdya",
+        "end_time": 15.496359646782825,
+        "matrix_error": 0.00039608131481875305,
+        "leakage": 7.713818391612084e-07
+      },
+      {
+        "name": "back",
+        "end_time": 24.35203470110129,
+        "matrix_error": 0.0007663401754146594,
+        "leakage": 2.8249540314626445e-05
+      },
+      {
+        "name": "holdzb",
+        "end_time": 25.262148539739385,
+        "matrix_error": 0.0008124393616864648,
+        "leakage": 2.7092638623076876e-05
+      },
+      {
+        "name": "main",
+        "end_time": 34.11782359405785,
+        "matrix_error": 0.0011788836329359603,
+        "leakage": 3.828271162147966e-06
+      },
+      {
+        "name": "holdyb",
+        "end_time": 35.02793743269595,
+        "matrix_error": 0.0011788836329353126,
+        "leakage": 3.828271162148153e-06
+      },
+      {
+        "name": "back",
+        "end_time": 43.88361248701442,
+        "matrix_error": 0.0015480439136340016,
+        "leakage": 3.787416452254246e-05
+      },
+      {
+        "name": "holdza",
+        "end_time": 45.20010165582228,
+        "matrix_error": 0.0016157621059637332,
+        "leakage": 3.089264491029344e-05
+      },
+      {
+        "name": "go",
+        "end_time": 54.05577671014075,
+        "matrix_error": 0.0019809169993228086,
+        "leakage": 6.8385673803287e-06
+      },
+      {
+        "name": "holdyb",
+        "end_time": 54.965890548778845,
+        "matrix_error": 0.0019809169993222128,
+        "leakage": 6.838567380328294e-06
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 56.435471607820546,
+        "matrix_error": 0.001980916999322019,
+        "leakage": 6.838567380329088e-06
+      },
+      {
+        "name": "back",
+        "end_time": 65.29114666213901,
+        "matrix_error": 0.0023510474551111512,
+        "leakage": 4.710490335617261e-05
+      },
+      {
+        "name": "hold_corr_za",
+        "end_time": 65.48963512049457,
+        "matrix_error": 0.0023760682686710887,
+        "leakage": 6.494268259344215e-05
+      },
+      {
+        "name": "go",
+        "end_time": 74.34531017481304,
+        "matrix_error": 0.002716097933991725,
+        "leakage": 9.39511237485687e-06
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 75.81489123385474,
+        "matrix_error": 0.0027160979339915497,
+        "leakage": 9.39511237485657e-06
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 77.28447229289644,
+        "matrix_error": 0.0027160979339914187,
+        "leakage": 9.395112374857257e-06
+      },
+      {
+        "name": "back",
+        "end_time": 86.1401473472149,
+        "matrix_error": 0.003056412813825504,
+        "leakage": 5.608989602117018e-05
+      },
+      {
+        "name": "hold_corr_za",
+        "end_time": 86.33863580557046,
+        "matrix_error": 0.003081853600485826,
+        "leakage": 6.76303077458644e-05
+      },
+      {
+        "name": "go",
+        "end_time": 95.19431085988893,
+        "matrix_error": 0.0033791460849926765,
+        "leakage": 1.1130192260691439e-05
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 96.66389191893063,
+        "matrix_error": 0.0033791460849925156,
+        "leakage": 1.1130192260691378e-05
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 98.13347297797233,
+        "matrix_error": 0.003379146084992251,
+        "leakage": 1.1130192260692374e-05
+      },
+      {
+        "name": "back",
+        "end_time": 106.9891480322908,
+        "matrix_error": 0.0036679397258606865,
+        "leakage": 6.54563554907039e-05
+      },
+      {
+        "name": "hold_corr_za",
+        "end_time": 107.18763649064636,
+        "matrix_error": 0.003689044480746191,
+        "leakage": 5.83063925027555e-05
+      },
+      {
+        "name": "go",
+        "end_time": 116.04331154496482,
+        "matrix_error": 0.0039287779848200055,
+        "leakage": 1.1867585864947398e-05
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 117.51289260400652,
+        "matrix_error": 0.003928777984819992,
+        "leakage": 1.1867585864947278e-05
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 118.98247366304822,
+        "matrix_error": 0.003928777984819701,
+        "leakage": 1.18675858649479e-05
+      },
+      {
+        "name": "back",
+        "end_time": 127.83814871736669,
+        "matrix_error": 0.004150863194377026,
+        "leakage": 6.889852708077652e-05
+      },
+      {
+        "name": "hold_corr_za",
+        "end_time": 128.03663717572223,
+        "matrix_error": 0.00416599421813925,
+        "leakage": 4.141217371309632e-05
+      },
+      {
+        "name": "go",
+        "end_time": 136.89231223004072,
+        "matrix_error": 0.004339081355897968,
+        "leakage": 1.3978184624553786e-05
+      },
+      {
+        "name": "hold_corr_yb",
+        "end_time": 138.36189328908242,
+        "matrix_error": 0.004339081355897783,
+        "leakage": 1.3978184624554173e-05
+      },
+      {
+        "name": "III",
+        "end_time": 142.28888410606967,
+        "matrix_error": 0.004339080406710157,
+        "leakage": 1.3974750394226457e-05
+      }
+    ],
+    "full_projected_matrix_real": [
+      [
+        -0.340823237707649,
+        -0.000917199045383621
+      ],
+      [
+        0.00039923804774383287,
+        -0.3481152361835818
+      ]
+    ],
+    "full_projected_matrix_imag": [
+      [
+        -0.9401196110717531,
+        -0.0016981377722863344
+      ],
+      [
+        0.0018914109688207281,
+        -0.9374439250959257
+      ]
+    ]
+  },
+  "convergence": {
+    "full_U_difference": 1.516801694194075e-07,
+    "matrix_metric_difference": 1.1291384037839802e-08,
+    "leakage_difference": 1.6324743172654779e-13,
+    "sampled_peak_difference": 1.8654072828646164e-07,
+    "refined_unitarity_error": 2.1428329854548204e-10
+  }
+}

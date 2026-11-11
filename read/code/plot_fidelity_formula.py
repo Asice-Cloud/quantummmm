@@ -1,7 +1,7 @@
 """Evaluate the explicit scalar formula and compare with PRB 111 Fig. 1(d).
 
-The plotted heatmap is evaluated by nested-integral quadrature (see analytic_continuation.md), not
-by solving the original Schrödinger equation. Independent ODE samples only
+This historical cosine-protocol heatmap uses nested-integral quadrature,
+not propagation of the original Schrödinger equation. Independent ODE samples only
 check the formula implementation. No parameters or time scales are fitted.
 """
 
