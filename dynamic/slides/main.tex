@@ -1,0 +1,348 @@
+% !TeX program = xelatex
+% Content source: ../dynamics_geometry_report.md (five sections, same order).
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage[UTF8,fontset=fandol]{ctex}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\graphicspath{{assets/}}
+
+\definecolor{Ink}{HTML}{19334A}
+\definecolor{Blue}{HTML}{2374BC}
+\definecolor{Teal}{HTML}{008F81}
+\definecolor{Orange}{HTML}{D26341}
+\definecolor{Muted}{HTML}{607487}
+\definecolor{Pale}{HTML}{EDF6F5}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{frametitle}{fg=Ink,bg=white}
+\setbeamercolor{takeaway}{fg=Ink,bg=Pale}
+\setbeamercolor{footline}{fg=Muted,bg=white}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{footline}{size=\tiny}
+\usefonttheme{professionalfonts}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{Teal}\small\textbullet}
+\setbeamertemplate{frametitle}{%
+  \vspace{2mm}\insertframetitle\par\vspace{2mm}}
+\setbeamertemplate{footline}{%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.84\paperwidth,ht=2.5ex,dp=1.5ex,leftskip=9mm]{footline}
+      从固定轴进动到可调相位
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.16\paperwidth,ht=2.5ex,dp=1.5ex,rightskip=9mm]{footline}
+      \hfill\insertframenumber\,/\,\inserttotalframenumber
+    \end{beamercolorbox}}}
+\newcommand{\keypoint}[1]{%
+  \par\medskip
+  \begin{beamercolorbox}[wd=\linewidth,sep=2mm]{takeaway}
+    \small\raggedright #1\par
+  \end{beamercolorbox}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\nvec}{\bm{n}_0}
+\newcommand{\ampC}{\mathsf{C}}
+\newcommand{\ampS}{\mathsf{S}}
+\newcommand{\coef}[1]{\mathcal{I}_{#1}}
+\hypersetup{colorlinks=true,urlcolor=Blue,linkcolor=Blue}
+\title{从固定轴进动到可调相位}
+\subtitle{三段动力学矩阵、常 \texorpdfstring{$\delta$}{delta} 约束与有序级数}
+\author{}
+\date{}
+
+\begin{document}
+
+% 01 -- Report introduction.
+\begin{frame}[plain]
+  \relax
+  {\color{Teal}\large 动力学结果汇报\par}
+  \vspace{5mm}
+  {\LARGE\bfseries 从固定轴进动到可调相位\par}
+  \vspace{3mm}
+  {\large 三段动力学矩阵、常 $\delta$ 约束与有序级数\par}
+  \vspace{6mm}
+  \begin{beamercolorbox}[wd=\linewidth,sep=3mm]{takeaway}
+    \centering
+    \textbf{研究目标}\par\medskip
+    安排波形，使第二段成为固定轴进动，\par
+    使三段末端成为“已知固定旋转 $\times$ 可调相位”。\par
+  \end{beamercolorbox}
+  \vspace{4mm}
+  文献提供常 $\delta$ 的构造思路；有序级数给出同一传播矩阵的全阶结果。
+  \par\vspace{4mm}
+  {\small\color{Muted}采用固定宇称的二维低能模型，省略共同能量相位。\par}
+\end{frame}
+
+% 02 -- Section 1: first and third propagators and their phases.
+\begin{frame}{1. 三段矩阵：第一、三段}
+  \relax
+  {\small
+  路径进度 $u(t):0\to1$，$q(u)=\sqrt{u^2+(1-u)^2}$。\par
+  各段局部时间均从零计起，时长分别为 $T_1,T_2,T_3$。\par}
+  \[
+  \begin{aligned}
+  D_1(t)&=\begin{pmatrix}e^{-i\phi_1}&0\\0&e^{i\phi_1}\end{pmatrix},
+  &D_3(t)&=\begin{pmatrix}
+    \cos\phi_3&-\sin\phi_3\\\sin\phi_3&\cos\phi_3
+  \end{pmatrix}.
+  \end{aligned}
+  \]
+  \[
+  \phi_1(t)=\frac{1}{\hbar}\int_0^t
+    \frac{\eta u(v)^2-E_1[1-u(v)]}{q(u(v))}\,dv,
+  \qquad \phi_3(t)=\frac{E_1t}{\hbar}.
+  \]
+  {\small
+  $E_1>0$：固定杂化能；$\eta>0$：弱耦合最大幅度。\par
+  $X,Y,Z$ 为 Pauli 矩阵，$I$ 为单位矩阵。\par}
+  \keypoint{第一段绕 $Z$ 轴，第三段绕 $Y$ 轴；$\phi_1,\phi_3$ 是累计相位。}
+\end{frame}
+
+% 03 -- Section 1: general second propagator.
+\begin{frame}{1. 三段矩阵：第二段}
+  第二段一般为变轴演化：
+  \[
+  h_2(t)=h_Z(t)Z+h_Y(t)Y,
+  \qquad h_Z=\eta(1-u),\quad h_Y=\frac{E_1u}{q(u)}.
+  \]
+  \[
+  p(t)=\frac{1}{\hbar}\int_0^t h_Z(v)\,dv.
+  \]
+  \[
+  \boxed{D_2(t)=\begin{pmatrix}
+    e^{-ip}\ampC&-e^{-ip}\ampS\\
+    e^{ip}\ampS^*&e^{ip}\ampC^*
+  \end{pmatrix}.}
+  \]
+  \medskip
+  $p$ 是提出的 $Z$ 旋转中的累计相位。\par\smallskip
+  $\ampC,\ampS$ 是两个复振幅函数；$*$ 表示复共轭。
+\end{frame}
+
+% 04 -- Section 1: original series, no additional interpretation.
+\begin{frame}{1. 有序级数：两个复振幅的定义}
+  两个复振幅分别由偶数阶、奇数阶有序积分组成：
+  \[
+  \begin{aligned}
+    \ampC(t)&=\sum_{j=0}^{\infty}(-1)^j\coef{2j}(t),\\[4pt]
+    \ampS(t)&=\sum_{j=0}^{\infty}(-1)^j\coef{2j+1}(t).
+  \end{aligned}
+  \]
+  \[
+  \coef{0}(t)=1,
+  \]
+  \[
+  \boxed{\coef{m}(t)=\frac{1}{\hbar}\int_0^t
+    h_Y(v)e^{2ip(v)}\coef{m-1}(v)^*\,dv.}
+  \]
+\end{frame}
+
+% 05 -- Section 2: moving frame and its coordinates.
+\begin{frame}{2. 控制条件：活动标架}
+  将第二段的能量分量写成“大小 $+$ 方向”：
+  \[
+  \epsilon(t)=\sqrt{h_Z(t)^2+h_Y(t)^2},
+  \qquad\beta(t)=\operatorname{atan2}\!\bigl(h_Y(t),h_Z(t)\bigr).
+  \]
+  \[
+  h_2=\epsilon(\cos\beta\,Z+\sin\beta\,Y).
+  \]
+  {\small $\epsilon$ 为正能量尺度，能隙为 $2\epsilon$；方向角 $\beta:0\to\pi/2$。\par}
+  \[
+  \boxed{c(t)=F(t)\chi(t),\qquad F(t)=e^{i\beta(t)X/2}.}
+  \]
+  \begin{itemize}\setlength{\itemsep}{3pt}
+    \item $c$：连续低能基底中的态系数。
+    \item $\chi$：跟随能量轴的活动标架中的态系数。
+    \item $F$：换基矩阵；$c$ 与 $\chi$ 描述同一个态。
+  \end{itemize}
+\end{frame}
+
+% 06 -- Section 2: constant ratio and the cited idea only.
+\begin{frame}{2. 控制条件：常 $\delta$ 约束}
+  活动标架中的哈密顿量及控制比值为
+  \[
+  \widetilde h(t)=\epsilon(t)[Z+\delta(t)X],
+  \]
+  \[
+  \boxed{\delta(t)=\frac{\hbar\dot\beta(t)}{2\epsilon(t)}=\delta_0>0.}
+  \]
+  \keypoint{在这一指定标架中，$\epsilon>0$ 时：任意初态的全过程固定轴进动，当且仅当 $\delta$ 恒定。}
+  \medskip
+  固定的是“能量轴转速 $/$ 能隙频率”，不要求能隙恒定。
+  \par\medskip
+  {\small
+  \textbf{文献思路：}Fehse 等研究能量轴随时间转动的两态系统，利用这一恒定比值，将活动标架中的演化化为固定轴旋转。\par
+  {\color{Muted}Phys. Rev. B \textbf{107}, 245303 (2023)。}\par}
+\end{frame}
+
+% 07 -- Section 2: actual parameter constraints.
+\begin{frame}{2. 控制条件：对应的实际参数约束}
+  设 $C$ 为强控制能量尺度，第二段保持
+  \[
+  d=0,\qquad |t_2|=C(1-u),\qquad
+  |t_3|=Cu,\qquad |t_1|=\eta(1-u).
+  \]
+  按下面的速度走过这条路径：
+  \[
+  \boxed{\frac{dt}{du}
+  =\frac{\hbar}{2\delta_0\epsilon(u)}\frac{d\beta(u)}{du}.}
+  \qquad T_2=\int_0^1\frac{dt}{du}\,du.
+  \]
+  {\small
+  $d$ 是量子点能量控制，$t_1,t_2,t_3$ 是隧穿耦合。\par\smallskip
+  $\epsilon(u),\beta(u)$ 已由前面的 $h_Z,h_Y$ 完全指定。\par}
+  \keypoint{约束的是波形速度和时长，不需要把 $E_1/\eta$ 调到某个特殊值。}
+\end{frame}
+
+% 08 -- Section 3: all analytical results in the source report.
+\begin{frame}{3. 固定轴进动与累计相位}
+  固定轴及其对应矩阵：
+  \[
+  \nvec=\frac{(\delta_0,0,1)}{\sqrt{1+\delta_0^2}},
+  \qquad N_0=\frac{Z+\delta_0X}{\sqrt{1+\delta_0^2}}.
+  \]
+  绕该轴的进动角：
+  \[
+  \Phi(t)=\frac{2\sqrt{1+\delta_0^2}}{\hbar}\int_0^t\epsilon(v)\,dv
+  =\frac{\sqrt{1+\delta_0^2}}{\delta_0}\,\beta(t).
+  \]
+  第二段的完整结果：
+  \[
+  \boxed{D_2(t)=
+  \underbrace{e^{i\beta(t)X/2}}_{\text{标架旋转}}
+  \underbrace{\left[
+    \cos\frac{\Phi(t)}{2}\,I-i\sin\frac{\Phi(t)}{2}\,N_0
+  \right]}_{\text{固定轴进动}}.}
+  \]
+  {\small $\nvec$ 是 Bloch 球上的单位方向，$N_0$ 是作用于两态的矩阵。\par}
+\end{frame}
+
+% 09 -- Section 3, figure 1: first two panels.
+\begin{frame}{3. 几何图像：同一演化的两套坐标}
+  \centering
+  \includegraphics[width=\linewidth,height=4.9cm,keepaspectratio]{bloch_frames.pdf}\par
+  \smallskip
+  {\small $\delta_0=1/\sqrt{15}$，初态为 $\ket{+Z}$。\par}
+  \keypoint{左图：$\chi$ 绕固定轴走一圈。\par
+  右图：还原 $F$ 后，$c$ 从 $+Z$ 到达 $+Y$。}
+\end{frame}
+
+% 10 -- Section 3, figure 1: phase panel and its caption.
+\begin{frame}{3. 相位图像：两支权重不变，相对相位积累}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.51\textwidth}
+      \centering\includegraphics[width=\linewidth]{branch_phases.pdf}
+    \end{column}
+    \begin{column}{.45\textwidth}
+      固定轴的两个本征态分别乘上
+      \[
+      \ket{\pm\nvec}:\quad e^{\mp i\Phi/2}.
+      \]
+      \smallskip
+      \textbf{两支权重不变，}\par
+      \textbf{相对相位增加 $\Phi$。}\par\medskip
+      $\beta$：能量轴的方向角。\par\smallskip
+      $\Phi$：态绕固定轴的进动角。
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 11 -- Section 4: substituted recurrence and all-order sum.
+\begin{frame}{4. 级数结果：同一个完整矩阵}
+  \relax
+  {\small 将常 $\delta_0$ 波形代入原递推，改用 $\beta$ 参数化：\par}
+  \[
+  \begin{aligned}
+    p(\beta)&=\frac{\sin\beta}{2\delta_0},\\[3pt]
+    \coef{m}(\beta)&=\frac{1}{2\delta_0}\int_0^\beta
+      \sin v\,e^{i\sin v/\delta_0}\coef{m-1}(v)^*\,dv.
+  \end{aligned}
+  \]
+  {\small 提出相同的 $F$，有序级数重组为常矩阵的指数级数：\par}
+  \[
+  \begin{aligned}
+    F^\dagger D_2
+    &=\sum_{m=0}^{\infty}\frac{1}{m!}
+      \left[-\frac{i\beta}{2\delta_0}(Z+\delta_0X)\right]^m\\[2pt]
+    &=\cos\frac{\Phi}{2}\,I-i\sin\frac{\Phi}{2}\,N_0.
+  \end{aligned}
+  \]
+  {\small
+  高阶项经过重组求和，并未逐项消失；重组后的幂次不是原耦合展开的阶数。非常数 $\delta$ 时，原级数仍然有效。\par}
+\end{frame}
+
+% 12 -- Section 4, figure 2: transition-probability panel.
+\begin{frame}{4. 级数对照：低能态之间的转移}
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.57\textwidth}
+      \includegraphics[width=\linewidth]{series_mixing.pdf}
+    \end{column}
+    \begin{column}{.39\textwidth}
+      {\small 初态取 $\ket{+Z}$。活动标架中 $\ket{-Z}$ 上的概率为\par}
+      \[
+      \begin{aligned}
+        P_-&=\left|[F^\dagger D_2]_{21}\right|^2\\[3pt]
+        &=\frac{\delta_0^2}{1+\delta_0^2}\sin^2\frac{\Phi}{2}.
+      \end{aligned}
+      \]
+      {\small $\delta_0=1/\sqrt{15}$ 时，最高为 $1/16=6.25\%$，进动一圈后回到零。\par}
+    \end{column}
+  \end{columns}
+  \keypoint{有限阶级数逐步逼近闭式。这是低能空间内部的转移，不是辅助高能态的泄漏。}
+\end{frame}
+
+% 13 -- Section 4, figure 2: matrix-error panel.
+\begin{frame}{4. 级数对照：全过程的矩阵差}
+  \[
+  \max_{\beta\in[0,\pi/2]}
+  \left\|D_2^{(M)}(\beta)-D_2^{\mathrm{closed}}(\beta)\right\|_2.
+  \]
+  \begin{columns}[c,onlytextwidth]
+    \begin{column}{.56\textwidth}
+      \includegraphics[width=\linewidth]{series_error.pdf}
+    \end{column}
+    \begin{column}{.40\textwidth}
+      $M$ 为保留的级数阶数。\par\medskip
+      \textcolor{Blue}{蓝线}：计算得到的差值。\par\medskip
+      \textcolor{Orange}{虚线}：保守的截断余项上界。\par\medskip
+      保留阶数增加后，级数连同相位信息一起逼近完整闭式矩阵。
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 14 -- Section 5: endpoint condition.
+\begin{frame}{5. 协议结果：末端整圈返回}
+  常 $\delta$ 保证固定轴；末端整圈返回还需要进一步选值。
+  \par\medskip
+  由于第二段终点 $\beta=\pi/2$，令进动角为整数圈：
+  \[
+  \delta_0=\delta_n=\frac{1}{\sqrt{16n^2-1}},
+  \qquad\Phi(T_2)=2\pi n,\qquad n=1,2,\ldots
+  \]
+  于是
+  \[
+  \boxed{D_2(T_2)=(-1)^nF_f,}
+  \]
+  \[
+  F_f=F(T_2)=e^{i\pi X/4}.
+  \]
+  $F_f$ 是第二段末端的固定旋转。
+\end{frame}
+
+% 15 -- Section 5: final result and the source report's final caveat.
+\begin{frame}{5. 协议结果：固定旋转乘可调相位}
+  接回第一、三段，在第三段结束时，两种方法均给出
+  \[
+  \boxed{D=D_3D_2D_1=F_f e^{-i\Gamma Z},}
+  \]
+  \[
+  \Gamma=\phi_1(T_1)+\frac{E_1T_3}{\hbar}+n\pi.
+  \]
+  \begin{itemize}\setlength{\itemsep}{4pt}
+    \item 两个输入 $Z$ 分量分别获得 $-\Gamma$ 和 $+\Gamma$，再经过同一个固定旋转 $F_f$。
+    \item 相对相位为 $2\Gamma$；$n\pi$ 只贡献共同符号。
+  \end{itemize}
+  \keypoint{这里得到的是动力学矩阵 $D$。物理循环门仍为 $U=BD$；$B$ 是低能基底闭环后的几何返回，本约定下 $B=e^{i\pi X/4}$。}
+\end{frame}
+
+\end{document}

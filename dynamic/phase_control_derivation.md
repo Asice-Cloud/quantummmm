@@ -750,6 +750,128 @@ $$
 
 再乘 $D_3,D_1$ 及第 5 节的终点等待矩阵，即恢复正文开头的 $D(w)=F_f e^{-i\Gamma(w)Z}$。这是同一模型内的解析等价证明，不替代完整物理模型的适用性检查。
 
+<a id="variable-delta"></a>
+
+### 7.3 非常数 delta：变轴进动与分支混合的精确表达
+
+本节均在同一个领先二维模型内讨论，取 $\epsilon(t)>0$、分段光滑控制。先考虑光滑区间。保持 $F=e^{i\beta X/2}$、$c=F\chi$，无须假设 $\delta$ 常数，就有
+
+$$
+\boxed{i\hbar\dot\chi=\widetilde h(t)\chi,\qquad
+\widetilde h(t)=\epsilon(t)[Z+\delta(t)X],\qquad
+\delta(t)=\frac{\hbar\dot\beta(t)}{2\epsilon(t)}.}
+$$
+
+固定轴被替换为瞬时轴 $\boldsymbol n(t)=(\delta(t),0,1)/\sqrt{1+\delta(t)^2}$。令 $\mathcal E(t)=\epsilon(t)\sqrt{1+\delta(t)^2}$，则
+
+$$
+\dot{\boldsymbol m}_\chi=\frac{2\mathcal E}{\hbar}\boldsymbol n(t)\times\boldsymbol m_\chi,
+\qquad
+\frac{d}{dt}(\boldsymbol n\cdot\boldsymbol m_\chi)
+=\dot{\boldsymbol n}\cdot\boldsymbol m_\chi.
+$$
+
+态始终作局部进动，但轴也在动，轨迹一般不再是某根固定轴周围的圆。进一步跟随这根轴，取
+
+$$
+\vartheta(t)=\arctan\delta(t),\qquad
+G(t)=e^{-i\vartheta(t)Y/2},\qquad \chi=G\zeta.
+$$
+
+由 $GZG^\dagger=\boldsymbol n\cdot\boldsymbol\sigma$，得到精确方程
+
+$$
+\boxed{i\hbar\dot\zeta=
+\left[\underbrace{\mathcal E(t)Z}_{\text{相位积累}}
+-\underbrace{\frac{\hbar\dot\vartheta(t)}2Y}_{\text{轴转动产生的混合}}\right]\zeta,
+\qquad \dot\vartheta=\frac{\dot\delta}{1+\delta^2}.}
+$$
+
+这是非常数与常数情形的直接区别。相位仍可明确提出，但跟随轴的坐标变换额外产生非对角联络。定义
+
+$$
+\Theta(t)=\frac1\hbar\int_0^t\mathcal E(v)\,dv,\qquad
+\zeta(t)=e^{-i\Theta(t)Z}\begin{pmatrix}a_+(t)\\a_-(t)\end{pmatrix}.
+$$
+
+剩余系数精确满足
+
+$$
+\boxed{\dot a_+=\frac{\dot\vartheta}{2}e^{2i\Theta}a_-,\qquad
+\dot a_-=-\frac{\dot\vartheta}{2}e^{-2i\Theta}a_+.}
+$$
+
+一般情况下，两支不仅积相位，还交换振幅。完整传播可写成
+
+$$
+\boxed{D_2(t)=F(t)G(t)e^{-i\Theta(t)Z}\mathcal M(t)G^\dagger(0),}
+$$
+
+$$
+\mathcal M(t)=\mathcal T\exp\left\{
+\frac{i}{2}\int_0^t\dot\vartheta(v)
+\left[Y\cos2\Theta(v)+X\sin2\Theta(v)\right]dv\right\},\qquad\mathcal M(0)=I.
+$$
+
+这里采用第二段 $F(0)=I$；末端右侧的 $G^\dagger(0)$ 不可漏掉。该式是精确分解，并未声称一般的 $\mathcal M$ 已被求成初等函数。它将变化来源明确集中在 $\dot\vartheta$。若 $\delta=\delta_0$，则 $G$ 固定、$\mathcal M(t)=I$，立即恢复前文的固定轴解，且 $2\Theta=\Phi$。
+
+更精确的必要性可由对易子证明：
+
+$$
+\boxed{[\widetilde h(t),\widetilde h(s)]
+=2i\epsilon(t)\epsilon(s)[\delta(s)-\delta(t)]Y.}
+$$
+
+因为 $\epsilon>0$，所有时刻两两对易，当且仅当 $\delta$ 为常数。等价地，在上述指定活动标架中，存在一根全过程固定的进动轴，或在跟随瞬时轴的标架中对任意初态均只有分支相位积累，均要求 $\dot\vartheta=0$。这不排除非常数波形在末端通过干涉消除混合，也不排除进一步换基后出现其他可解结构。
+
+### 7.4 为什么不能说“只有常 delta 时级数才可解”
+
+第 6 节的 $J_m$ 级数适用于任意有限时长的可积波形，不以常 $\delta$ 为条件。若 $\beta$ 严格单调且 $\delta(\beta)>0$，还可将第 7.1 节推广为
+
+$$
+\begin{aligned}
+p(\beta)&=\nu P(s(\beta))=\int_0^\beta\frac{\cos v}{2\delta(v)}\,dv,\\
+\mathcal I_0&=1,\\
+\mathcal I_m(\beta)&=\int_0^\beta\frac{\sin v}{2\delta(v)}
+e^{2ip(v)}\mathcal I_{m-1}(v)^*\,dv.
+\end{aligned}
+$$
+
+只要 $L(\beta)=\int_0^\beta|\sin v/[2\delta(v)]|dv$ 有限，仍有 $|\mathcal I_m|\le L^m/m!$，奇偶级数依旧绝对一致收敛。如果暂停使 $\delta=0$、$\beta$ 不能作局部时间坐标，应回到原时间或 $s$ 的递推，不能把换元失效误认为传播无解。
+
+在 $\beta$ 坐标中，活动标架的方程为
+
+$$
+i\frac{d\widetilde D}{d\beta}=A(\beta)\widetilde D,
+\qquad A(\beta)=\frac X2+\frac{Z}{2\delta(\beta)}.
+$$
+
+其有序级数开头两阶为
+
+$$
+\widetilde D=I-i\int_0^\beta A(v)dv
+-\int_0^\beta dv_1\int_0^{v_1}dv_2\,A(v_1)A(v_2)+\cdots.
+$$
+
+常 $\delta_0$ 时 $A=A_0$，第 $m$ 阶就是 $(-i\beta A_0)^m/m!$，由 $A_0^2\propto I$ 可全阶求和。非常数时，
+
+$$
+[A(v_1),A(v_2)]=\frac{i}{2}
+\left[\frac1{\delta(v_1)}-\frac1{\delta(v_2)}\right]Y,
+$$
+
+第二阶就出现普通无序指数缺少的对易子贡献，不能继续直接按同一个常矩阵的幂求和。这说明简化为何成立，而不是证明其他求和方法不存在。
+
+一个具体反例是**分段常值**的 $\delta(\beta)$：在 $[0,\beta_*]$ 取 $\delta_a>0$，在 $[\beta_*,\beta_f]$ 取 $\delta_b>0$，且 $\delta_a\ne\delta_b$。这对应本联动模型允许的分段光滑速度安排。即使全程 $\delta$ 非常数，仍有精确闭式
+
+$$
+\boxed{D_2(\beta_f)=F(\beta_f)
+e^{-i(\beta_f-\beta_*)A_b}e^{-i\beta_*A_a},\qquad
+A_j=\frac X2+\frac{Z}{2\delta_j}.}
+$$
+
+每个因子都可用正弦、余弦展开。这是两个不同轴的有序旋转，不是单根固定轴上的全过程进动。故准确结论是：**常 delta 是本活动标架中固定轴、两支全过程无混合的充要条件，也是本单一指数闭式的直接构造条件；它不是有序级数收敛、所有解析可解协议或末端相位门的必要条件。**
+
 <a id="errors"></a>
 
 ## 8. 哪些结论精确，哪些还受物理近似限制
