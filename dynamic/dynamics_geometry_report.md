@@ -80,15 +80,23 @@ c(t)=F(t)\chi(t),
 \qquad F(t)=e^{i\beta(t)X/2}.
 $$
 
-$F$ 是换基矩阵。活动标架中的哈密顿量及控制比值为
+$F$ 绕 $X$ 轴转动坐标，使新的 $Z$ 轴对准原哈密顿量的能量轴，因此 $F^\dagger h_2F=\epsilon Z$。由于标架随时间转动，还会产生 $-i\hbar F^\dagger\dot F=(\hbar\dot\beta/2)X$ 项；这来自换基，不是额外施加的控制场。
+
+活动标架中的哈密顿量及控制条件为
 
 $$
-\widetilde h(t)=\epsilon(t)\,[Z+\delta(t)X],
-\qquad
+\begin{aligned}
+\widetilde h_2(t)&=F^\dagger h_2F-i\hbar F^\dagger\dot F\\
+&=\epsilon(t)Z+\frac{\hbar\dot\beta(t)}{2}X
+=\epsilon(t)\,[Z+\delta(t)X].
+\end{aligned}
+$$
+
+$$
 \boxed{\delta(t)=\frac{\hbar\dot\beta(t)}{2\epsilon(t)}=\delta_0>0.}
 $$
 
-**在这个指定标架中，$\epsilon>0$ 时，任意初态的全过程固定轴进动，当且仅当 $\delta$ 恒定。** 这个条件固定的是“能量轴转速 / 能隙频率”，不要求能隙恒定。
+**在这个指定标架中，$\epsilon>0$ 时，任意初态的全过程固定轴进动，当且仅当 $\delta$ 恒定。** 此时 $X$ 项与 $Z$ 项的系数之比固定为 $\delta_0$，而 $\epsilon(t)$ 仍可变化。
 
 参考了:[Fehse 等Generalized fast quasiadiabatic population transfer for improved qubit readout,
 shuttling, and noise mitigation](../arts/2023_Fehse_generalized_fast_quasiadiabatic_transfer.pdf)研究能量轴随时间转动的两态系统，参考其思想，用这一恒定比值，把活动标架中的演化化成固定轴旋转。我们将该思路用于本模型的联动控制路径。
@@ -146,6 +154,14 @@ $$
 ![固定轴进动、标架旋转与累计相位](figures/constant_delta_geometry.png)
 
 图 1 取 $\delta_0=1/\sqrt{15}$、初态 $|+Z\rangle$：左图是 $\chi$ 绕固定轴走一圈；中图是还原 $F$ 后，$c$ 从 $+Z$ 到 $+Y$；右图是两支相位分别从 $0$ 积累到 $\mp\pi$。图中的 $\boldsymbol n_1$ 就是该例的固定轴 $\boldsymbol n_0$。
+
+**第二段终点条件：** $u(T_2)=1$，所以 $h_Z(T_2)=0$、$h_Y(T_2)=E_1>0$，即 $\beta(T_2)=\pi/2$。此时
+
+$$
+F_f=e^{i\pi X/4},\qquad F_f|+Z\rangle=|+Y\rangle.
+$$
+
+因此左图的 Bloch 方向回到 $+Z$ 后，换回 $c=F\chi$，中图的终点方向为 $+Y$。
 
 ## 4. 级数方法的结果：同一个完整矩阵
 

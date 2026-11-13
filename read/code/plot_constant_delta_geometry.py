@@ -123,9 +123,11 @@ def main():
     c.grid(alpha=0.15)
     c.legend(loc="lower center", bbox_to_anchor=(0.5, -0.47), fontsize=10, frameon=False)
 
-    fig.text(0.045, 0.10, r"$\Phi=4\beta:\ 0\to2\pi$，固定轴倾角 $\sin\vartheta_1=1/4$", fontsize=13)
+    fig.text(0.045, 0.10,
+             r"第二段终点：$u=1\ \Rightarrow\ h_Z=0,\ h_Y=E_1>0\ \Rightarrow\ \beta(T_2)=\pi/2$",
+             fontsize=13)
     fig.text(0.045, 0.04,
-             r"终点：两支均乘 $-1$，故 $D_2(T_2)=-F_f$；Bloch 球不显示这个共同符号。",
+             r"$F_f=e^{i\pi X/4}$ 将 $+Z$ 转到 $+Y$：$F_f|+Z\rangle=|+Y\rangle$。左图回到 $+Z$，换回原坐标后中图到达 $+Y$。",
              fontsize=12, color="#536A7C")
     OUT.mkdir(parents=True, exist_ok=True)
     for suffix in ("png", "pdf"):

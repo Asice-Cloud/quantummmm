@@ -150,25 +150,26 @@
   \[
   \boxed{c(t)=F(t)\chi(t),\qquad F(t)=e^{i\beta(t)X/2}.}
   \]
-  \begin{itemize}\setlength{\itemsep}{3pt}
-    \item $c$：连续低能基底中的态系数。
-    \item $\chi$：跟随能量轴的活动标架中的态系数。
-    \item $F$：换基矩阵；$c$ 与 $\chi$ 描述同一个态。
-  \end{itemize}
+  {\small
+  $c$、$\chi$ 分别是同一个态在连续低能基底、活动标架中的系数。\par}
+  \keypoint{$F$ 绕 $X$ 轴转动坐标，使新的 $Z$ 轴对准能量轴，因此 $F^\dagger h_2F=\epsilon Z$。}
 \end{frame}
 
 % 06 -- Section 2: constant ratio and the cited idea only.
 \begin{frame}{2. 控制条件：常 $\delta$ 约束}
-  活动标架中的哈密顿量及控制比值为
+  标架随时间转动，在哈密顿量中产生 $X$ 项：
   \[
-  \widetilde h(t)=\epsilon(t)[Z+\delta(t)X],
+  \widetilde h_2=F^\dagger h_2F-i\hbar F^\dagger\dot F
+  =\epsilon Z+\frac{\hbar\dot\beta}{2}X.
   \]
+  {\small $X$ 项来自换基，不是额外施加的控制场。\par}
   \[
+  \widetilde h_2=\epsilon[Z+\delta X],\qquad
   \boxed{\delta(t)=\frac{\hbar\dot\beta(t)}{2\epsilon(t)}=\delta_0>0.}
   \]
   \keypoint{在这一指定标架中，$\epsilon>0$ 时：任意初态的全过程固定轴进动，当且仅当 $\delta$ 恒定。}
   \medskip
-  固定的是“能量轴转速 $/$ 能隙频率”，不要求能隙恒定。
+  此时 $X$ 项与 $Z$ 项的系数之比固定为 $\delta_0$。
   \par\medskip
   {\small
   \textbf{文献思路：}Fehse 等研究能量轴随时间转动的两态系统，利用这一恒定比值，将活动标架中的演化化为固定轴旋转。\par
@@ -223,8 +224,9 @@
   \includegraphics[width=\linewidth,height=4.9cm,keepaspectratio]{bloch_frames.pdf}\par
   \smallskip
   {\small $\delta_0=1/\sqrt{15}$，初态为 $\ket{+Z}$。\par}
-  \keypoint{左图：$\chi$ 绕固定轴走一圈。\par
-  右图：还原 $F$ 后，$c$ 从 $+Z$ 到达 $+Y$。}
+  \keypoint{第二段终点：$u=1\Rightarrow h_Z=0,\ h_Y=E_1>0\Rightarrow\beta(T_2)=\pi/2$。\par
+  此时 $F_f=e^{i\pi X/4}$，将 $+Z$ 转到 $+Y$：$F_f\ket{+Z}=\ket{+Y}$。\par
+  左图绕固定轴一圈回到 $+Z$；换回 $c=F\chi$ 后，右图到达 $+Y$。}
 \end{frame}
 
 % 10 -- Section 3, figure 1: phase panel and its caption.

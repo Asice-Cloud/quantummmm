@@ -65,6 +65,8 @@ def bloch_frames(beta, phi):
              color=GREEN, fontsize=14)
     b.text2D(.79, .30, "终点 +Y", transform=b.transAxes,
              color=ORANGE, fontsize=14)
+    b.text2D(.64, .19, r"$u=1,\ \beta=\pi/2$", transform=b.transAxes,
+             color=ORANGE, fontsize=13)
     direction(b, original[2400], original[2401]-original[2399], BLUE)
     save(fig, "bloch_frames")
 
