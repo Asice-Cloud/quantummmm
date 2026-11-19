@@ -47,3 +47,13 @@ $$
 - 本联动路径的速度函数、三段组合与终点等待公式由本模型代入得到。
 - $J_m$ 的递推、收敛及全阶和证明两种矩阵表达一致。
 - 原始器件的控制精度、辅助泄漏和误差大小需要对选定协议另行核验。
+
+## 5. Lewis–Riesenfeld 不变量：同一波形约束的另一种推导
+
+X. Chen、E. Torrontegui、J. G. Muga，*Lewis-Riesenfeld invariants and transitionless quantum driving*，PRA **83**, 062116 (2011)。
+
+[期刊](https://doi.org/10.1103/PhysRevA.83.062116) · [作者预印本](https://arxiv.org/pdf/1102.3449)。预印本标题使用 *transitionless tracking algorithm*；重点读第 II.A 节的不变量方程及 LR 相位公式。
+
+在本模型中选取 $J=F N_0F^\dagger$，其中 $N_0=(Z+\delta_0X)/\sqrt{1+\delta_0^2}$。不变量条件 $\dot J+(i/\hbar)[h_2,J]=0$ 恰好要求 $\dot\beta=2\delta_0\epsilon/\hbar$，于是给出与固定轴法相同的波形。LR 相位恢复 $D_2=F e^{-i\Theta N_0}$。具体代入、波形求解与积分分类见[固定轴波形](fixed_axis_waveform.md)。
+
+一般不变量反向设计可以改变整个哈密顿量；此处保留既定联动路径，只反求其时间安排。能否实现其他不变量形状，还需检查可用控制是否足够。
