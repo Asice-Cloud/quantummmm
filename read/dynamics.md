@@ -1,6 +1,6 @@
 # 模型与低能投影：两个保留态、连续基底和几何返回
 
-本篇说明主推导使用的二维模型从何而来。相位构造及级数证明统一见[完整正文](../dynamic/phase_control_derivation.md)，物理近似的条件见[误差与适用范围](error_bounds.md)。
+本篇说明主推导使用的二维模型从何而来。相位构造及级数证明统一见[完整正文](../dynamic/theory/phase_control_derivation.md)，物理近似的条件见[误差与适用范围](error_bounds.md)。
 
 [模型](#sec-1) · [两个低能态与平行输运](#sec-2) · [传播与几何返回](#sec-3)
 
@@ -220,7 +220,7 @@ D_3=e^{-i\alpha_3Y},\quad \alpha_3=\frac{eT_3}{\hbar},
 \qquad D=D_3D_2D_1.
 $$
 
-$D_2$ 的通用递推、常 $\delta$ 闭式及两者的等价证明全部见[正文第四节](../dynamic/phase_control_derivation.md#series)。
+$D_2$ 的通用递推、常 $\delta$ 闭式及两者的等价证明全部见[正文第六、七节](../dynamic/theory/phase_control_derivation.md#series)。
 
 闭环后 $P_0(T)=P_0(0)$，但 $\mathcal Q(T)=\mathcal Q(0)B$、$B=e^{i\pi X/4}$。提取共同能量相位后，固定起点基底中的物理门为
 
@@ -232,4 +232,4 @@ $$
 
 若重复相同周期，必须先组合单圈物理门：$U_{\rm two}=(BD)^2$，一般不等于 $B^2D^2$。
 
-[图中符号和坐标的解释](figures/parallel_transport/README.md) · [返回完整推导](../dynamic/phase_control_derivation.md)
+[图中符号和坐标的解释](figures/parallel_transport/README.md) · [返回完整推导](../dynamic/theory/phase_control_derivation.md)

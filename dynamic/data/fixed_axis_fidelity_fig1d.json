@@ -1,0 +1,21 @@
+{
+  "protocol": "one normalized fixed-axis envelope per ratio, rescaled to a common stage time T for each run",
+  "max_error_vs_direct_2d_at_20_samples": 2.240430063693566e-13,
+  "r_range": [
+    0.1,
+    10.0
+  ],
+  "lambda_range": [
+    0.0,
+    12.0
+  ],
+  "definition": "f=abs(((B D)^2)[0,1])**2",
+  "delta": "J(r)/(2 lambda)",
+  "one_turn_delta": 0.2581988897471611,
+  "one_turn_lambda_at_r1": 3.447066839812281,
+  "quadrature": "512 point Gauss-Legendre for J and K",
+  "grid": [
+    241,
+    601
+  ]
+}

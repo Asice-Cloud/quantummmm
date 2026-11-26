@@ -143,7 +143,7 @@ $$
 T_2=t(1)=__DURATION__\,\hbar/C.
 $$
 
-![强弱门控的具体波形](figures/gate_waveform_001.png)
+![强弱门控的具体波形](../figures/gate_waveform_001.png)
 
 可直接使用的采样如下，耦合列均以 $C$ 为单位：
 
@@ -151,11 +151,11 @@ $$
 |---|---|---|---|---|---|
 __ROWS__
 
-[完整 2001 点 CSV](data/gate_waveform_001.csv) · [矢量图 PDF](figures/gate_waveform_001.pdf) · [生成代码](../read/code/plot_gate_waveform_001.py)
+[完整 2001 点 CSV](../data/gate_waveform_001.csv) · [矢量图 PDF](../figures/gate_waveform_001.pdf) · [生成代码](../../read/code/plot_gate_waveform_001.py)
 
 **这次核验到哪里。** 对导出采样使用保形三次插值，重建出的 $\delta(t)$ 相对目标值的最大偏差为 __DELTA_ERROR__。将这条插值波形直接代入原二维方程 $i\dot D_2=h_2(t)D_2$，末端与 $-F_f$ 的矩阵谱范数差为 __ENDPOINT_ERROR__。因此，这是一条已具体算出并在低能模型内核验的第二段波形。
 
-这里没有加入额外等待，也没有更改 $E_1$。本次未评估段间平滑连接及完整模型的辅助泄漏；常 δ 波形通常具有非零端点速度，不能直接将原余弦脉冲的端点平滑性沿用到这里。
+本例的常 δ 波形在两端具有非零速度。段间连接和完整模型的辅助泄漏需按实际三段协议评估。
 """
     # Escape table-cell bars so the Markdown table has the intended columns.
     note = note.replace("$|t_1|/C$", "$\\lvert t_1\\rvert/C$")
@@ -165,7 +165,9 @@ __ROWS__
     note = note.replace("__ROWS__", "\n".join(sample_rows))
     note = note.replace("__DELTA_ERROR__", f"{relative_delta_error:.2e}")
     note = note.replace("__ENDPOINT_ERROR__", f"{endpoint_error:.2e}")
-    (ROOT/"dynamic/gate_waveform_001.md").write_text(note, encoding="utf-8")
+    note_path = ROOT / "dynamic/theory/gate_waveform_001.md"
+    note_path.parent.mkdir(parents=True, exist_ok=True)
+    note_path.write_text(note, encoding="utf-8")
     print(f"T2 = {total:.12f}; delta = {DELTA:.12f}")
     print(f"Max relative delta deviation (exported pulse): {relative_delta_error:.3e}")
     print(f"Projected endpoint matrix error: {endpoint_error:.3e}")

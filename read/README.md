@@ -1,6 +1,6 @@
 # 模型依据与误差
 
-完整研究主线见[相位推导与级数证明](../dynamic/phase_control_derivation.md)。本目录保留两篇配套文档：
+当前研究见[固定轴标定点附近的三段动力学](../dynamic/research/fixed_E_ratio_dynamics.md)，参考点的构造见[固定轴相位推导](../dynamic/theory/phase_control_derivation.md)。本目录保留两篇配套文档：
 
 | 文档 | 用途 |
 |---|---|

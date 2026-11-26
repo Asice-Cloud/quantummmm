@@ -2,7 +2,7 @@
 
 更新日期：2026-11-12。
 
-已下载的拓展论文与原始核心论文统一保存在本目录。下表编号仅为原文资源索引；当前推导见[常 $\delta$ 相位与级数证明](../dynamic/phase_control_derivation.md)，变量对应见[文献说明](../dynamic/literature.md)。
+已下载的拓展论文与原始核心论文统一保存在本目录。下表编号仅为原文资源索引；当前推导见[常 $\delta$ 相位与级数证明](../dynamic/theory/phase_control_derivation.md)，变量对应见[文献说明](../dynamic/theory/literature.md)。
 
 新增文件采用 `出版年份_第一作者_主题.pdf` 命名。年份按正式发表年份，下载版本另行标注；arXiv 首页的版本或排版日期可能不同。原有的 `2008.pdf`、`prb105.pdf`、`prb111.pdf`、`prb113.pdf` 保持原名。
 

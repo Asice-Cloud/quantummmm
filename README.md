@@ -1,16 +1,13 @@
-# Majorana 动力学相位控制
+# Majorana 编织中的低能动力学
 
-当前主线：**用文献的常 $\delta$ 思想推导可调相位，用有序级数证明完整矩阵一致。**
+从器件标定的杂化能和弱隧穿峰值出发，生成三段共用的固定轴脉冲，预测末端动力学相位，并评估比值漂移引起的偏转。三段采用同一段长，脉冲的合成条件见[波形与可实现性](dynamic/README.md)。
 
-组会汇报先读[动力学几何与两种方法](dynamic/dynamics_geometry_report.md)。完整论证见[研究正文](dynamic/phase_control_derivation.md)，其余两篇作为细节补充：
-
-| 文档 | 内容 |
+| 查阅内容 | 文档 |
 |---|---|
-| [汇报文档](dynamic/dynamics_geometry_report.md) | 动力学的几何解释、文献常 $\delta$ 解、级数等价证明与三图 |
-| [完整文档](dynamic/phase_control_derivation.md) | 从文献思想到动力学机制、具体相位协议及级数等价证明 |
-| [模型与低能投影](read/dynamics.md) | 两个保留态、连续基底、三段哈密顿量与几何返回 |
-| [误差与适用范围](read/error_bounds.md) | 辅助间隙和速度、累计误差、矩阵核验与级数截断 |
-
-[文献与符号对应](dynamic/literature.md) · [原始论文库](arts/README.md) · [原模型记录](model.md)
-
-正文包含平行输运、弱耦合投影与固定轴进动三图。代码和已有计算数据保留在 `read/code/`、`read/data/`、`dynamic/data/`；这些历史计算不自动构成当前常 $\delta_n$ 协议的数值验证。原始截面图为 [solution.png](solution.png)。
+| 本次组会：波形、三段相位、锁定波形后的比值漂移 | [结果汇报与配图](dynamic/slides/waveform_and_ratio_drift.md) |
+| 门控波形、谐波系数与采样 | [波形公式](dynamic/theory/fixed_axis_waveform.md#time-harmonics) · [采样表与播放条件](dynamic/theory/fixed_axis_waveform.md#sampled-pulse) |
+| 比值失配的一阶矩阵和局部误差 | [推导与核验](dynamic/research/fixed_E_ratio_checks.md) |
+| 物理模型、低能投影与误差 | [模型](model.md) · [低能推导](read/dynamics.md) · [误差界](read/error_bounds.md) |
+| 固定轴参考解 | [常 $\delta$ 推导](dynamic/theory/phase_control_derivation.md) · [上次组会：固定轴的构造](dynamic/slides/dynamics_geometry_report.md) |
+| PRB 111 原协议 | [余弦协议对照](dynamic/theory/prb111_cosine.md) · [保真度解析报告](read/analytic_continuation_report.md) |
+| 文献 | [模型与方法](dynamic/theory/literature.md) · [论文库](arts/README.md) |

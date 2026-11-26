@@ -1,38 +1,15 @@
-# 动力学结果汇报幻灯片
+# 动力学组会汇报
 
-严格按照 `dynamic/dynamics_geometry_report.md` 的五个部分制作，共 15 页，16:9 Beamer 幻灯片。只对原文做拆页、公式排版和图像分面板，不补入推导正文或此前讨论中的其他内容。
+**本次汇报**从波形和三段校准解出发。第三部分的三幅图依次说明进动轴怎样偏离、横向旋转怎样积累、偏转怎样传到第三段。[完整汇报稿](waveform_and_ratio_drift.md) · [直接看变比值的几何图解](waveform_and_ratio_drift.md#ratio-geometry)
 
-## 在 Overleaf 编译
+## 上次汇报：固定轴进动与可调相位
 
-1. 新建项目，选择 **Upload Project**，上传 `dynamics_overleaf.zip`。
-2. 将 **Compiler** 设为 **XeLaTeX**，主文件选择 `main.tex`。
-3. 点击 **Recompile**，下载 PDF，即可用于全屏汇报。
+15 页 Beamer 幻灯片，按三段矩阵、固定轴条件、Bloch 球进动、有序级数和末端相位五部分展开。[上次汇报稿](dynamics_geometry_report.md) · [幻灯片 PDF](../../dynamics_slides.pdf)
 
-仓库中的 [dynamics_slides.pdf](dynamics_slides.pdf) 是本次已编译的成品，可以直接用于汇报。ZIP 内只打包源码、说明和所需图片。
+### 在 Overleaf 编译上次幻灯片
 
-`main.tex` 与 `assets/` 必须保持在同一目录。中文使用 TeX Live 自带的 Fandol 字体，无需上传系统字体；图片为内嵌字体的矢量 PDF。无需 shell escape、外部网络或额外插件。
+1. 选择 **New Project → Upload Project**，上传工程包。
+2. 选择 **XeLaTeX**，将主文件设为 `main.tex`。
+3. 点击 **Recompile**，下载 PDF。
 
-## 页面安排
-
-| 页码 | 内容 |
-|---|---|
-| 1 | 文档开头：研究目标与模型范围 |
-| 2–4 | 第一部分：三段矩阵与有序级数 |
-| 5–7 | 第二部分：活动标架、常 delta 与实际参数约束 |
-| 8–10 | 第三部分：固定轴进动、Bloch 图与累计相位 |
-| 11–13 | 第四部分：级数结果与两张对照图 |
-| 14–15 | 第五部分：整圈返回与最终相位 |
-
-标题对应原文的五部分编号，源码注释注明各页与原文的对应关系。无额外讲稿或附录；标题页不含预设姓名或日期。
-
-图像沿用原报告的数据与物理约定，为投影放大字号并拆分面板。再生成图片可在仓库根目录运行：
-
-```sh
-.venv/bin/python read/code/plot_dynamics_slides.py
-```
-
-不包含 0.01 参数试算波形、动画或额外等待步骤。它是可编译为幻灯片 PDF 的 TeX 源码，不是可编辑的 `.pptx` 文件。
-
-本次已使用 TeX Live 2026 的 XeLaTeX 实际编译两遍，并逐页查看 15 页 PDF。最终编译日志无错误、缺字或横向/纵向溢出警告。长公式分行排版；矩阵差公式放在图文分栏之外，避免挤出栏宽。
-
-上一版封面还有一处 TeX 命令与中文直接相连，导致“可调相位”文字被作为命令吞掉。本版已消除该问题，并删除正文以外的补充讲解。
+工程使用 TeX Live 自带的 Fandol 中文字体。主文件从同级的 `assets/` 读取四张矢量图。[TeX 源码](main.tex)
