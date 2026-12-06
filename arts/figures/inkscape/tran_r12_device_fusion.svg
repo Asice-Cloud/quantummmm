@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="292mm" height="98mm" viewBox="0 0 1460 490" role="img" font-family="DejaVu Sans, sans-serif">
+  <title>Measurement-only exchange of γ₁ and γ₂</title>
+  <desc>Left: six Majoranas on a common floating island. Two facing three-pronged outlines show all six ends; their shared superconducting connection is outside this schematic. Each small open circle in a tip denotes one Majorana mode. Only physical Majoranas 1, 2, 3 and 4 appear in the measurement sequence. Modes 5 and 6 complete the hexon encoding and are not measured in this sequence. The central dot is reserved for optional feedback on modes 1 and 2, separate from the parity readout apparatus omitted in this schematic. Prepare positive P34, then measure P23, P13 and P34. Right: the same two example records in the full six-mode fusion representation. The first branch has chronological outcomes ++++, the second +-++. No feedback is included in these projector products.</desc>
+  <sodipodi:namedview id="view" pagecolor="#ffffff" inkscape:current-layer="active-device"/>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="画布" sodipodi:insensitive="true">
+    <rect width="1460" height="490" fill="white" inkscape:label="白底"/>
+    <path d="M480 22 V468" stroke="#D3DDE0" fill="none" inkscape:label="分隔线" transform="translate(500 0)"/>
+    <path d="M500 22 V468" fill="none" stroke="#D3DDE0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="active-device" inkscape:groupmode="layer" inkscape:label="器件 · 四个参与测量的端点">
+    <g id="common-island" inkscape:groupmode="layer" inkscape:label="浮岛">
+      <path d="M46 80 H198 V108 H72 V147 H198 V175 H72 V214 H198 V242 H46 Z" fill="#F3DADE" stroke="#963D4D" stroke-width="1.8" stroke-linejoin="round" inkscape:label="左侧三齿轮廓" id="island-left"/>
+      <path d="M448 80 H296 V108 H422 V147 H296 V175 H422 V214 H296 V242 H448 Z" fill="#F3DADE" stroke="#963D4D" stroke-width="1.8" stroke-linejoin="round" inkscape:label="右侧三齿轮廓" id="island-right"/>
+    </g>
+    <g id="qd-feedback" inkscape:groupmode="layer" inkscape:label="QD · 可选反馈">
+      <g id="qd-tunnel-contacts" inkscape:label="可调隧穿接触">
+        <path d="M190 94 L247 161" fill="none" stroke="#69767B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" inkscape:label="QD ↔ γ1" id="contact-gamma1"/>
+        <path d="M190 161 L247 161" fill="none" stroke="#69767B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" inkscape:label="QD ↔ γ2" id="contact-gamma2"/>
+      </g>
+      <g id="feedback-dot" inkscape:label="量子点">
+        <circle cx="247" cy="161" r="17" fill="#F2C673" stroke="#8A5619" stroke-width="1.5" id="qd-shape" inkscape:label="QD 轮廓"/>
+        <text x="247" y="166" fill="#202B32" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" inkscape:label="QD 标签" font-weight="600" id="qd-label">QD</text>
+      </g>
+    </g>
+    <g id="active-modes" inkscape:groupmode="layer" inkscape:label="六个 Majorana 端点">
+      <g inkscape:label="γ₁" id="device-gamma-1">
+        <circle cx="184" cy="94" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-1-point" inkscape:label="零模 γ1"/>
+        <text x="184" y="73" fill="#963D4D" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₁" id="device-gamma-1-label">γ₁</text>
+      </g>
+      <g inkscape:label="γ₂" id="device-gamma-2">
+        <circle cx="184" cy="161" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-2-point" inkscape:label="零模 γ2"/>
+        <text x="184" y="140" fill="#963D4D" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₂" id="device-gamma-2-label">γ₂</text>
+      </g>
+      <g inkscape:label="γ₃" id="device-gamma-3">
+        <circle cx="310" cy="94" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-3-point" inkscape:label="零模 γ3"/>
+        <text x="310" y="73" fill="#202B32" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₃" id="device-gamma-3-label">γ₃</text>
+      </g>
+      <g inkscape:label="γ₄" id="device-gamma-4">
+        <circle cx="310" cy="161" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-4-point" inkscape:label="零模 γ4"/>
+        <text x="310" y="140" fill="#202B32" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₄" id="device-gamma-4-label">γ₄</text>
+      </g>
+      <g inkscape:label="γ₅" id="device-gamma-5">
+        <circle cx="184" cy="228" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-5-point" inkscape:label="零模 γ5"/>
+        <text x="184" y="207" fill="#202B32" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₅" id="device-gamma-5-label">γ₅</text>
+      </g>
+      <g inkscape:label="γ₆" id="device-gamma-6">
+        <circle cx="310" cy="228" r="6.6" fill="white" stroke="#963D4D" stroke-width="2" id="device-gamma-6-point" inkscape:label="零模 γ6"/>
+        <text x="310" y="207" fill="#202B32" text-anchor="middle" font-family="DejaVu Serif, serif" font-size="20" inkscape:label="γ₆" id="device-gamma-6-label">γ₆</text>
+      </g>
+    </g>
+    <g id="device-forward" inkscape:groupmode="layer" inkscape:label="投影乘积 · 正向">
+      <g data-latex="\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{+}^{(23)}\,\Pi_{+}^{(34)}" role="img" aria-label="\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{+}^{(23)}\,\Pi_{+}^{(34)}" inkscape:label="投影乘积" transform="translate(53 300.5054) scale(2.65)" id="device-forward-product">
+        <g id="device-forward-product-1" inkscape:label="投影 Π(34) +">
+          <text id="device-forward-product-1-symbol" inkscape:label="算符 Π" x="3.468619" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-forward-product-1-pair" inkscape:label="测量端点" x="10.945924" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(34)</text>
+          <text id="device-forward-product-1-parity" inkscape:label="宇称读数" x="10.825924" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+        <g id="device-forward-product-2" inkscape:label="投影 Π(13) +">
+          <text id="device-forward-product-2-symbol" inkscape:label="算符 Π" x="26.902304" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-forward-product-2-pair" inkscape:label="测量端点" x="34.379608999999995" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(13)</text>
+          <text id="device-forward-product-2-parity" inkscape:label="宇称读数" x="34.259609" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+        <g id="device-forward-product-3" inkscape:label="投影 Π(23) +">
+          <text id="device-forward-product-3-symbol" inkscape:label="算符 Π" x="50.336974" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-forward-product-3-pair" inkscape:label="测量端点" x="57.814279" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(23)</text>
+          <text id="device-forward-product-3-parity" inkscape:label="宇称读数" x="57.694279" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+        <g id="device-forward-product-4" inkscape:label="投影 Π(34) +">
+          <text id="device-forward-product-4-symbol" inkscape:label="算符 Π" x="73.771644" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-forward-product-4-pair" inkscape:label="测量端点" x="81.24894900000001" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(34)</text>
+          <text id="device-forward-product-4-parity" inkscape:label="宇称读数" x="81.128949" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+      </g>
+      <g data-latex="\longrightarrow" role="img" aria-label="\longrightarrow" inkscape:label="投影乘积到逻辑门" id="device-forward-arrow">
+        <path id="device-forward-arrow-path" inkscape:label="箭头" d="M 316 330.185 H 346.4 M 341.2 324.885 Q 342.2 328.385 346.4 330.185 Q 342.2 331.985 341.2 335.485" fill="none" stroke="#202B32" stroke-width=".89" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g data-latex="R_{12}" role="img" aria-label="R_{12}" inkscape:label="正交换门 R₁₂" transform="translate(368 309.0594) scale(2.75)" id="device-forward-gate">
+        <text id="device-forward-gate-symbol" inkscape:label="门符号" x="3.365028" y="9.326744" font-size="9.25" font-family="DejaVu Serif, serif" fill="#202B32" font-style="italic">R</text>
+        <text id="device-forward-gate-pair" inkscape:label="交换端点" x="10.565956" y="10.749032" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">12</text>
+      </g>
+    </g>
+    <g id="device-inverse" inkscape:groupmode="layer" inkscape:label="投影乘积 · 逆向">
+      <g data-latex="\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{\Odd}^{(23)}\,\Pi_{+}^{(34)}" role="img" aria-label="\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{\Odd}^{(23)}\,\Pi_{+}^{(34)}" inkscape:label="投影乘积" transform="translate(53 361.5054) scale(2.65)" id="device-inverse-product">
+        <g id="device-inverse-product-1" inkscape:label="投影 Π(34) +">
+          <text id="device-inverse-product-1-symbol" inkscape:label="算符 Π" x="3.468619" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-inverse-product-1-pair" inkscape:label="测量端点" x="10.945924" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(34)</text>
+          <text id="device-inverse-product-1-parity" inkscape:label="宇称读数" x="10.825924" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+        <g id="device-inverse-product-2" inkscape:label="投影 Π(13) +">
+          <text id="device-inverse-product-2-symbol" inkscape:label="算符 Π" x="26.902304" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-inverse-product-2-pair" inkscape:label="测量端点" x="34.379608999999995" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(13)</text>
+          <text id="device-inverse-product-2-parity" inkscape:label="宇称读数" x="34.259609" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+        <g id="device-inverse-product-3" inkscape:label="投影 Π(23) −">
+          <text id="device-inverse-product-3-symbol" inkscape:label="算符 Π" x="50.336974" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-inverse-product-3-pair" inkscape:label="测量端点" x="57.814279" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(23)</text>
+          <text id="device-inverse-product-3-parity" inkscape:label="宇称读数" x="57.694279" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#963D4D">−</text>
+        </g>
+        <g id="device-inverse-product-4" inkscape:label="投影 Π(34) +">
+          <text id="device-inverse-product-4-symbol" inkscape:label="算符 Π" x="73.771644" y="13.188402" font-size="9.35" font-family="DejaVu Serif, serif" fill="#202B32">Π</text>
+          <text id="device-inverse-product-4-pair" inkscape:label="测量端点" x="81.24894900000001" y="8.092838" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">(34)</text>
+          <text id="device-inverse-product-4-parity" inkscape:label="宇称读数" x="81.128949" y="15.630334" font-size="7.35" font-family="DejaVu Serif, serif" fill="#202B32">+</text>
+        </g>
+      </g>
+      <g data-latex="\longrightarrow" role="img" aria-label="\longrightarrow" inkscape:label="投影乘积到逻辑门" id="device-inverse-arrow">
+        <path id="device-inverse-arrow-path" inkscape:label="箭头" d="M 316 391.185 H 346.4 M 341.2 385.885 Q 342.2 389.385 346.4 391.185 Q 342.2 392.985 341.2 396.485" fill="none" stroke="#202B32" stroke-width=".89" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g data-latex="R_{12}^{-1}" role="img" aria-label="R_{12}^{-1}" inkscape:label="逆交换门 R₁₂⁻¹" transform="translate(368 364.7017) scale(2.75)" id="device-inverse-gate">
+        <text id="device-inverse-gate-symbol" inkscape:label="门符号" x="2.968817" y="11.346975" font-size="9.25" font-family="DejaVu Serif, serif" fill="#202B32" font-style="italic">R</text>
+        <text id="device-inverse-gate-power" inkscape:label="指数" x="10.350872" y="7.229409" font-size="6.28" font-family="DejaVu Serif, serif" fill="#202B32">−1</text>
+        <text id="device-inverse-gate-pair" inkscape:label="交换端点" x="10.276482" y="13.912966" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">12</text>
+      </g>
+    </g>
+  </g>
+  <g id="forward-position" inkscape:groupmode="layer" inkscape:label="融合 · 正向" transform="translate(-252 -113)" aria-label="Forward exchange with projector product ++++">
+    <g transform="translate(640 117) scale(1.06)" id="forward-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <g id="forward-guides" inkscape:label="测量层分隔线">
+        <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="forward-guide-1"/>
+        <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="forward-guide-2"/>
+        <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="forward-guide-3"/>
+      </g>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="forward-curve-1"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="forward-curve-2"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="forward-curve-3"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="forward-curve-4"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="forward-curve-5"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="forward-curve-6"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="forward-curve-7"/>
+    </g>
+    <g id="forward-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="forward-gamma-1">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="forward-gamma-2">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="forward-gamma-3">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="forward-gamma-4">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="forward-gamma-5">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="forward-gamma-6">γ₆</text>
+    </g>
+    <g id="forward-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="forward-readout-1">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="forward-readout-1-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="forward-readout-1-pair">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="forward-readout-1-parity">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="forward-readout-2">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="forward-readout-2-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="forward-readout-2-pair">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="forward-readout-2-parity">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome +" inkscape:label="Π (23) +" id="forward-readout-3">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="forward-readout-3-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="forward-readout-3-pair">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="forward-readout-3-parity">+</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="forward-readout-4">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="forward-readout-4-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="forward-readout-4-pair">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="forward-readout-4-parity">+</text>
+      </g>
+    </g>
+    <g data-latex="R_{12}" role="img" aria-label="R_{12}" inkscape:label="正交换门 R₁₂" transform="translate(999.5751 483.1001) scale(2.95)" id="forward-gate">
+      <text id="forward-gate-symbol" inkscape:label="门符号" x="3.365028" y="9.326744" font-size="9.25" font-family="DejaVu Serif, serif" fill="#202B32" font-style="italic">R</text>
+      <text id="forward-gate-pair" inkscape:label="交换端点" x="10.565956" y="10.749032" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">12</text>
+    </g>
+  </g>
+  <g id="inverse-position" inkscape:groupmode="layer" inkscape:label="融合 · 逆向" transform="translate(228 -113)" aria-label="Inverse exchange, chronological record +-++, projector product ++-+">
+    <g transform="translate(640 117) scale(1.06)" id="inverse-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <g id="inverse-guides" inkscape:label="测量层分隔线">
+        <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="inverse-guide-1"/>
+        <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="inverse-guide-2"/>
+        <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="inverse-guide-3"/>
+      </g>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="inverse-curve-1"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="inverse-curve-2"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="inverse-curve-3"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="inverse-curve-4"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="inverse-curve-5"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="inverse-curve-6"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="inverse-curve-7"/>
+      <path d="M282 169 C281.529 170.050 281.277 171.100 280.921 172.150 C280.564 173.200 280.007 174.250 279.219 175.300 C278.431 176.350 277.479 177.400 276.961 178.450 C276.443 179.500 276.445 180.550 276.710 181.600 C276.975 182.650 277.376 183.700 277.121 184.750 C276.865 185.800 275.885 186.850 274.719 187.900 C273.552 188.950 272.374 190.000 272.110 191.050 C271.846 192.100 272.540 193.150 273.440 194.200 C274.341 195.250 275.241 196.300 275.185 197.350 C275.128 198.400 274.100 199.450 273.000 200.500 C271.900 201.550 270.946 202.600 271.037 203.650 C271.128 204.700 272.249 205.750 273.440 206.800 C274.632 207.850 275.688 208.900 275.852 209.950 C276.016 211.000 275.331 212.050 274.719 213.100 C274.106 214.150 273.740 215.200 274.151 216.250 C274.562 217.300 275.682 218.350 276.710 219.400 C277.737 220.450 278.546 221.500 278.867 222.550 C279.189 223.600 279.110 224.650 279.219 225.700 C279.327 226.750 279.690 227.800 280.264 228.850 C280.838 229.900 281.529 230.950 282.000 232.000" fill="none" stroke="#963D4D" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" inkscape:label="Π₋⁽²³⁾ · γ₂ 侧费米子通道" id="inverse-curve-8"/>
+    </g>
+    <g id="inverse-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="inverse-gamma-1">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="inverse-gamma-2">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="inverse-gamma-3">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="inverse-gamma-4">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="inverse-gamma-5">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="inverse-gamma-6">γ₆</text>
+    </g>
+    <g id="inverse-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="inverse-readout-1">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="inverse-readout-1-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="inverse-readout-1-pair">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="inverse-readout-1-parity">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="inverse-readout-2">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="inverse-readout-2-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="inverse-readout-2-pair">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="inverse-readout-2-parity">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome −" inkscape:label="Π (23) −" id="inverse-readout-3">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="inverse-readout-3-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="inverse-readout-3-pair">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="inverse-readout-3-parity">−</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="inverse-readout-4">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="inverse-readout-4-symbol">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="inverse-readout-4-pair">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="inverse-readout-4-parity">+</text>
+      </g>
+    </g>
+    <g data-latex="R_{12}^{-1}" role="img" aria-label="R_{12}^{-1}" inkscape:label="逆交换门 R₁₂⁻¹" transform="translate(996.1354 477.3527) scale(2.95)" id="inverse-gate">
+      <text id="inverse-gate-symbol" inkscape:label="门符号" x="2.968817" y="11.346975" font-size="9.25" font-family="DejaVu Serif, serif" fill="#202B32" font-style="italic">R</text>
+      <text id="inverse-gate-power" inkscape:label="指数" x="10.350872" y="7.229409" font-size="6.28" font-family="DejaVu Serif, serif" fill="#202B32">−1</text>
+      <text id="inverse-gate-pair" inkscape:label="交换端点" x="10.276482" y="13.912966" font-size="6.35" font-family="DejaVu Serif, serif" fill="#202B32">12</text>
+    </g>
+  </g>
+</svg>

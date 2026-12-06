@@ -1,0 +1,386 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="276mm" height="129mm" viewBox="0 0 1840 860" role="img" font-family="DejaVu Sans, sans-serif" aria-labelledby="title desc" version="1.1" id="svg232" sodipodi:docname="tran_r12_supplement_all_outcomes.svg" inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)">
+  <defs id="defs232"/>
+  <title id="title">Measurement-only exchange: all eight parity records</title>
+  <desc id="desc">Supplement for the R12 protocol. Each panel reads bottom to top, with positive P34 preparation, P23, P13 and final P34. Columns have P23,P13 = ++, +−, −+, −−. Top row final +, bottom row final −. Each wavy red line is the fermion channel of one negative outcome. The gate label gives the data operation in the corresponding auxiliary-parity output sector, using Eqs. (7), (9) and (10) of Tran et al., arXiv:1909.03002. Gates are up to global phase. Each record has ideal probability 1/8.</desc>
+  <sodipodi:namedview id="view" inkscape:current-layer="branch-1" pagecolor="#ffffff" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:document-units="mm" inkscape:zoom="1.5156894" inkscape:cx="582.5732" inkscape:cy="251.04089" inkscape:window-width="1920" inkscape:window-height="995" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1"/>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="Page">
+    <rect width="1840" height="860" fill="white" id="rect1" inkscape:label="Page background"/>
+    <path d="M460 18 V842" stroke="#D3DDE0" fill="none" id="path1" inkscape:label="First column divider"/>
+    <path d="M920 18 V842" stroke="#D3DDE0" fill="none" id="path2" inkscape:label="Second column divider"/>
+    <path d="M1380 18 V842" stroke="#D3DDE0" fill="none" id="path3" inkscape:label="Third column divider"/>
+    <path d="M18 430 H1822" stroke="#D3DDE0" fill="none" id="path4" inkscape:label="Row divider"/>
+  </g>
+  <g id="branch-1" transform="translate(-768 -122)" inkscape:groupmode="layer" inkscape:label="++++ · R₁₂" aria-label="++++ → R₁₂" data-time-record="++++">
+    <g transform="translate(640 117) scale(1.06)" id="branch-1-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path5"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path6"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path7"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path8"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path9"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path10"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path11"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path12"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path13"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path14"/>
+    </g>
+    <g id="branch-1-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text14">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text15">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text16">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text17">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text18">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text19">γ₆</text>
+    </g>
+    <g id="branch-1-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g22">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text20">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text21">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text22">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="g25">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text23">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text24">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text25">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome +" inkscape:label="Π (23) +" id="g28">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text26">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text27">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text28">+</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g31">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text29">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text30">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text31">+</text>
+      </g>
+    </g>
+    <text id="branch-1-gate" inkscape:label="R₁₂" data-latex="R_{12}" aria-label="R₁₂" transform="translate(1009.797 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">R</tspan><tspan x="22" y="4.7" font-size="18">12</tspan></text>
+  </g>
+  <g id="branch-2" transform="translate(-308 -122)" inkscape:groupmode="layer" inkscape:label="++−+ · R₁₂⁻¹" aria-label="++−+ → R₁₂⁻¹" data-time-record="++−+">
+    <g transform="translate(640 117) scale(1.06)" id="branch-2-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path32"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path33"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path34"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path35"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path36"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path37"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path38"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path39"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path40"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path41"/>
+      <path d="M224 106 C223.529 107.050 223.277 108.100 222.921 109.150 C222.564 110.200 222.007 111.250 221.219 112.300 C220.431 113.350 219.479 114.400 218.961 115.450 C218.443 116.500 218.445 117.550 218.710 118.600 C218.975 119.650 219.376 120.700 219.121 121.750 C218.865 122.800 217.885 123.850 216.719 124.900 C215.552 125.950 214.374 127.000 214.110 128.050 C213.846 129.100 214.540 130.150 215.440 131.200 C216.341 132.250 217.241 133.300 217.185 134.350 C217.128 135.400 216.100 136.450 215.000 137.500 C213.900 138.550 212.946 139.600 213.037 140.650 C213.128 141.700 214.249 142.750 215.440 143.800 C216.632 144.850 217.688 145.900 217.852 146.950 C218.016 148.000 217.331 149.050 216.719 150.100 C216.106 151.150 215.740 152.200 216.151 153.250 C216.562 154.300 217.682 155.350 218.710 156.400 C219.737 157.450 220.546 158.500 220.867 159.550 C221.189 160.600 221.110 161.650 221.219 162.700 C221.327 163.750 221.690 164.800 222.264 165.850 C222.838 166.900 223.529 167.950 224.000 169.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="13" inkscape:label="(13) fermion channel" id="path42"/>
+    </g>
+    <g id="branch-2-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text42">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text43">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text44">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text45">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text46">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text47">γ₆</text>
+    </g>
+    <g id="branch-2-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g50">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text48">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text49">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text50">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome −" inkscape:label="Π (13) −" id="g53">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text51">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text52">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text53">−</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome +" inkscape:label="Π (23) +" id="g56">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text54">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text55">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text56">+</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g59">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text57">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text58">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text59">+</text>
+      </g>
+    </g>
+    <text id="branch-2-gate" inkscape:label="R₁₂⁻¹" data-latex="R_{12}^{-1}" aria-label="R₁₂⁻¹" transform="translate(1005.625 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">R</tspan><tspan x="22" y="7.4" font-size="18">12</tspan><tspan x="24.5" y="-11" font-size="18">−1</tspan></text>
+  </g>
+  <g id="branch-3" transform="translate(152 -122)" inkscape:groupmode="layer" inkscape:label="+−++ · R₁₂⁻¹" aria-label="+−++ → R₁₂⁻¹" data-time-record="+−++">
+    <g transform="translate(640 117) scale(1.06)" id="branch-3-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path60"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path61"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path62"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path63"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path64"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path65"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path66"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path67"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path68"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path69"/>
+      <path d="M282 169 C281.529 170.050 281.277 171.100 280.921 172.150 C280.564 173.200 280.007 174.250 279.219 175.300 C278.431 176.350 277.479 177.400 276.961 178.450 C276.443 179.500 276.445 180.550 276.710 181.600 C276.975 182.650 277.376 183.700 277.121 184.750 C276.865 185.800 275.885 186.850 274.719 187.900 C273.552 188.950 272.374 190.000 272.110 191.050 C271.846 192.100 272.540 193.150 273.440 194.200 C274.341 195.250 275.241 196.300 275.185 197.350 C275.128 198.400 274.100 199.450 273.000 200.500 C271.900 201.550 270.946 202.600 271.037 203.650 C271.128 204.700 272.249 205.750 273.440 206.800 C274.632 207.850 275.688 208.900 275.852 209.950 C276.016 211.000 275.331 212.050 274.719 213.100 C274.106 214.150 273.740 215.200 274.151 216.250 C274.562 217.300 275.682 218.350 276.710 219.400 C277.737 220.450 278.546 221.500 278.867 222.550 C279.189 223.600 279.110 224.650 279.219 225.700 C279.327 226.750 279.690 227.800 280.264 228.850 C280.838 229.900 281.529 230.950 282.000 232.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="23" inkscape:label="(23) fermion channel" id="path70"/>
+    </g>
+    <g id="branch-3-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text70">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text71">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text72">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text73">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text74">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text75">γ₆</text>
+    </g>
+    <g id="branch-3-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g78">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text76">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text77">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text78">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="g81">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text79">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text80">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text81">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome −" inkscape:label="Π (23) −" id="g84">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text82">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text83">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text84">−</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g87">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text85">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text86">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text87">+</text>
+      </g>
+    </g>
+    <text id="branch-3-gate" inkscape:label="R₁₂⁻¹" data-latex="R_{12}^{-1}" aria-label="R₁₂⁻¹" transform="translate(1005.625 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">R</tspan><tspan x="22" y="7.4" font-size="18">12</tspan><tspan x="24.5" y="-11" font-size="18">−1</tspan></text>
+  </g>
+  <g id="branch-4" transform="translate(612 -122)" inkscape:groupmode="layer" inkscape:label="+−−+ · R₁₂" aria-label="+−−+ → R₁₂" data-time-record="+−−+">
+    <g transform="translate(640 117) scale(1.06)" id="branch-4-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path88"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path89"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path90"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path91"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path92"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path93"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path94"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path95"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path96"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path97"/>
+      <path d="M224 106 C223.529 107.050 223.277 108.100 222.921 109.150 C222.564 110.200 222.007 111.250 221.219 112.300 C220.431 113.350 219.479 114.400 218.961 115.450 C218.443 116.500 218.445 117.550 218.710 118.600 C218.975 119.650 219.376 120.700 219.121 121.750 C218.865 122.800 217.885 123.850 216.719 124.900 C215.552 125.950 214.374 127.000 214.110 128.050 C213.846 129.100 214.540 130.150 215.440 131.200 C216.341 132.250 217.241 133.300 217.185 134.350 C217.128 135.400 216.100 136.450 215.000 137.500 C213.900 138.550 212.946 139.600 213.037 140.650 C213.128 141.700 214.249 142.750 215.440 143.800 C216.632 144.850 217.688 145.900 217.852 146.950 C218.016 148.000 217.331 149.050 216.719 150.100 C216.106 151.150 215.740 152.200 216.151 153.250 C216.562 154.300 217.682 155.350 218.710 156.400 C219.737 157.450 220.546 158.500 220.867 159.550 C221.189 160.600 221.110 161.650 221.219 162.700 C221.327 163.750 221.690 164.800 222.264 165.850 C222.838 166.900 223.529 167.950 224.000 169.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="13" inkscape:label="(13) fermion channel" id="path98"/>
+      <path d="M282 169 C281.529 170.050 281.277 171.100 280.921 172.150 C280.564 173.200 280.007 174.250 279.219 175.300 C278.431 176.350 277.479 177.400 276.961 178.450 C276.443 179.500 276.445 180.550 276.710 181.600 C276.975 182.650 277.376 183.700 277.121 184.750 C276.865 185.800 275.885 186.850 274.719 187.900 C273.552 188.950 272.374 190.000 272.110 191.050 C271.846 192.100 272.540 193.150 273.440 194.200 C274.341 195.250 275.241 196.300 275.185 197.350 C275.128 198.400 274.100 199.450 273.000 200.500 C271.900 201.550 270.946 202.600 271.037 203.650 C271.128 204.700 272.249 205.750 273.440 206.800 C274.632 207.850 275.688 208.900 275.852 209.950 C276.016 211.000 275.331 212.050 274.719 213.100 C274.106 214.150 273.740 215.200 274.151 216.250 C274.562 217.300 275.682 218.350 276.710 219.400 C277.737 220.450 278.546 221.500 278.867 222.550 C279.189 223.600 279.110 224.650 279.219 225.700 C279.327 226.750 279.690 227.800 280.264 228.850 C280.838 229.900 281.529 230.950 282.000 232.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="23" inkscape:label="(23) fermion channel" id="path99"/>
+    </g>
+    <g id="branch-4-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text99">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text100">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text101">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text102">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text103">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text104">γ₆</text>
+    </g>
+    <g id="branch-4-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g107">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text105">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text106">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text107">+</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome −" inkscape:label="Π (13) −" id="g110">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text108">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text109">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text110">−</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome −" inkscape:label="Π (23) −" id="g113">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text111">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text112">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text113">−</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g116">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text114">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text115">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text116">+</text>
+      </g>
+    </g>
+    <text id="branch-4-gate" inkscape:label="R₁₂" data-latex="R_{12}" aria-label="R₁₂" transform="translate(1009.797 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">R</tspan><tspan x="22" y="4.7" font-size="18">12</tspan></text>
+  </g>
+  <g id="branch-5" transform="translate(-768 308)" inkscape:groupmode="layer" inkscape:label="+++− · XR₁₂⁻¹" aria-label="+++− → XR₁₂⁻¹" data-time-record="+++−">
+    <g transform="translate(640 117) scale(1.06)" id="branch-5-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path117"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path118"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path119"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path120"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path121"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path122"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path123"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path124"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path125"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path126"/>
+      <path d="M340 48 C339.529 48.967 339.277 49.933 338.921 50.900 C338.564 51.867 338.007 52.833 337.219 53.800 C336.431 54.767 335.479 55.733 334.961 56.700 C334.443 57.667 334.445 58.633 334.710 59.600 C334.975 60.567 335.376 61.533 335.121 62.500 C334.865 63.467 333.885 64.433 332.719 65.400 C331.552 66.367 330.374 67.333 330.110 68.300 C329.846 69.267 330.540 70.233 331.440 71.200 C332.341 72.167 333.241 73.133 333.185 74.100 C333.128 75.067 332.100 76.033 331.000 77.000 C329.900 77.967 328.946 78.933 329.037 79.900 C329.128 80.867 330.249 81.833 331.440 82.800 C332.632 83.767 333.688 84.733 333.852 85.700 C334.016 86.667 333.331 87.633 332.719 88.600 C332.106 89.567 331.740 90.533 332.151 91.500 C332.562 92.467 333.682 93.433 334.710 94.400 C335.737 95.367 336.546 96.333 336.867 97.300 C337.189 98.267 337.110 99.233 337.219 100.200 C337.327 101.167 337.690 102.133 338.264 103.100 C338.838 104.067 339.529 105.033 340.000 106.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="34" inkscape:label="(34) fermion channel" id="path127"/>
+    </g>
+    <g id="branch-5-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text127">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text128">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text129">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text130">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text131">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text132">γ₆</text>
+    </g>
+    <g id="branch-5-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome −" inkscape:label="Π (34) −" id="g135">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text133">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text134">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text135">−</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="g138">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text136">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text137">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text138">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome +" inkscape:label="Π (23) +" id="g141">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text139">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text140">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text141">+</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g144">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text142">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text143">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text144">+</text>
+      </g>
+    </g>
+    <text id="branch-5-gate" inkscape:label="XR₁₂⁻¹" data-latex="XR_{12}^{-1}" aria-label="XR₁₂⁻¹" transform="translate(993.807 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">X</tspan><tspan x="25" y="0" font-size="27" font-style="italic">R</tspan><tspan x="46" y="7.4" font-size="18">12</tspan><tspan x="48.5" y="-11" font-size="18">−1</tspan></text>
+  </g>
+  <g id="branch-6" transform="translate(-308 308)" inkscape:groupmode="layer" inkscape:label="++−− · XR₁₂" aria-label="++−− → XR₁₂" data-time-record="++−−">
+    <g transform="translate(640 117) scale(1.06)" id="branch-6-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path145"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path146"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path147"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path148"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path149"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path150"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path151"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path152"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path153"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path154"/>
+      <path d="M340 48 C339.529 48.967 339.277 49.933 338.921 50.900 C338.564 51.867 338.007 52.833 337.219 53.800 C336.431 54.767 335.479 55.733 334.961 56.700 C334.443 57.667 334.445 58.633 334.710 59.600 C334.975 60.567 335.376 61.533 335.121 62.500 C334.865 63.467 333.885 64.433 332.719 65.400 C331.552 66.367 330.374 67.333 330.110 68.300 C329.846 69.267 330.540 70.233 331.440 71.200 C332.341 72.167 333.241 73.133 333.185 74.100 C333.128 75.067 332.100 76.033 331.000 77.000 C329.900 77.967 328.946 78.933 329.037 79.900 C329.128 80.867 330.249 81.833 331.440 82.800 C332.632 83.767 333.688 84.733 333.852 85.700 C334.016 86.667 333.331 87.633 332.719 88.600 C332.106 89.567 331.740 90.533 332.151 91.500 C332.562 92.467 333.682 93.433 334.710 94.400 C335.737 95.367 336.546 96.333 336.867 97.300 C337.189 98.267 337.110 99.233 337.219 100.200 C337.327 101.167 337.690 102.133 338.264 103.100 C338.838 104.067 339.529 105.033 340.000 106.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="34" inkscape:label="(34) fermion channel" id="path155"/>
+      <path d="M224 106 C223.529 107.050 223.277 108.100 222.921 109.150 C222.564 110.200 222.007 111.250 221.219 112.300 C220.431 113.350 219.479 114.400 218.961 115.450 C218.443 116.500 218.445 117.550 218.710 118.600 C218.975 119.650 219.376 120.700 219.121 121.750 C218.865 122.800 217.885 123.850 216.719 124.900 C215.552 125.950 214.374 127.000 214.110 128.050 C213.846 129.100 214.540 130.150 215.440 131.200 C216.341 132.250 217.241 133.300 217.185 134.350 C217.128 135.400 216.100 136.450 215.000 137.500 C213.900 138.550 212.946 139.600 213.037 140.650 C213.128 141.700 214.249 142.750 215.440 143.800 C216.632 144.850 217.688 145.900 217.852 146.950 C218.016 148.000 217.331 149.050 216.719 150.100 C216.106 151.150 215.740 152.200 216.151 153.250 C216.562 154.300 217.682 155.350 218.710 156.400 C219.737 157.450 220.546 158.500 220.867 159.550 C221.189 160.600 221.110 161.650 221.219 162.700 C221.327 163.750 221.690 164.800 222.264 165.850 C222.838 166.900 223.529 167.950 224.000 169.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="13" inkscape:label="(13) fermion channel" id="path156"/>
+    </g>
+    <g id="branch-6-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text156">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text157">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text158">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text159">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text160">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text161">γ₆</text>
+    </g>
+    <g id="branch-6-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome −" inkscape:label="Π (34) −" id="g164">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text162">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text163">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text164">−</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome −" inkscape:label="Π (13) −" id="g167">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text165">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text166">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text167">−</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome +" inkscape:label="Π (23) +" id="g170">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text168">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text169">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text170">+</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g173">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text171">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text172">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text173">+</text>
+      </g>
+    </g>
+    <text id="branch-6-gate" inkscape:label="XR₁₂" data-latex="XR_{12}" aria-label="XR₁₂" transform="translate(997.979 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">X</tspan><tspan x="25" y="0" font-size="27" font-style="italic">R</tspan><tspan x="46" y="4.7" font-size="18">12</tspan></text>
+  </g>
+  <g id="branch-7" transform="translate(152 308)" inkscape:groupmode="layer" inkscape:label="+−+− · XR₁₂" aria-label="+−+− → XR₁₂" data-time-record="+−+−">
+    <g transform="translate(640 117) scale(1.06)" id="branch-7-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path174"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path175"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path176"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path177"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path178"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path179"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path180"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path181"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path182"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path183"/>
+      <path d="M340 48 C339.529 48.967 339.277 49.933 338.921 50.900 C338.564 51.867 338.007 52.833 337.219 53.800 C336.431 54.767 335.479 55.733 334.961 56.700 C334.443 57.667 334.445 58.633 334.710 59.600 C334.975 60.567 335.376 61.533 335.121 62.500 C334.865 63.467 333.885 64.433 332.719 65.400 C331.552 66.367 330.374 67.333 330.110 68.300 C329.846 69.267 330.540 70.233 331.440 71.200 C332.341 72.167 333.241 73.133 333.185 74.100 C333.128 75.067 332.100 76.033 331.000 77.000 C329.900 77.967 328.946 78.933 329.037 79.900 C329.128 80.867 330.249 81.833 331.440 82.800 C332.632 83.767 333.688 84.733 333.852 85.700 C334.016 86.667 333.331 87.633 332.719 88.600 C332.106 89.567 331.740 90.533 332.151 91.500 C332.562 92.467 333.682 93.433 334.710 94.400 C335.737 95.367 336.546 96.333 336.867 97.300 C337.189 98.267 337.110 99.233 337.219 100.200 C337.327 101.167 337.690 102.133 338.264 103.100 C338.838 104.067 339.529 105.033 340.000 106.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="34" inkscape:label="(34) fermion channel" id="path184"/>
+      <path d="M282 169 C281.529 170.050 281.277 171.100 280.921 172.150 C280.564 173.200 280.007 174.250 279.219 175.300 C278.431 176.350 277.479 177.400 276.961 178.450 C276.443 179.500 276.445 180.550 276.710 181.600 C276.975 182.650 277.376 183.700 277.121 184.750 C276.865 185.800 275.885 186.850 274.719 187.900 C273.552 188.950 272.374 190.000 272.110 191.050 C271.846 192.100 272.540 193.150 273.440 194.200 C274.341 195.250 275.241 196.300 275.185 197.350 C275.128 198.400 274.100 199.450 273.000 200.500 C271.900 201.550 270.946 202.600 271.037 203.650 C271.128 204.700 272.249 205.750 273.440 206.800 C274.632 207.850 275.688 208.900 275.852 209.950 C276.016 211.000 275.331 212.050 274.719 213.100 C274.106 214.150 273.740 215.200 274.151 216.250 C274.562 217.300 275.682 218.350 276.710 219.400 C277.737 220.450 278.546 221.500 278.867 222.550 C279.189 223.600 279.110 224.650 279.219 225.700 C279.327 226.750 279.690 227.800 280.264 228.850 C280.838 229.900 281.529 230.950 282.000 232.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="23" inkscape:label="(23) fermion channel" id="path185"/>
+    </g>
+    <g id="branch-7-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text185">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text186">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text187">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text188">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text189">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text190">γ₆</text>
+    </g>
+    <g id="branch-7-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome −" inkscape:label="Π (34) −" id="g193">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text191">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text192">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text193">−</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome +" inkscape:label="Π (13) +" id="g196">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text194">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text195">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text196">+</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome −" inkscape:label="Π (23) −" id="g199">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text197">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text198">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text199">−</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g202">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text200">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text201">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text202">+</text>
+      </g>
+    </g>
+    <text id="branch-7-gate" inkscape:label="XR₁₂" data-latex="XR_{12}" aria-label="XR₁₂" transform="translate(997.979 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">X</tspan><tspan x="25" y="0" font-size="27" font-style="italic">R</tspan><tspan x="46" y="4.7" font-size="18">12</tspan></text>
+  </g>
+  <g id="branch-8" transform="translate(612 308)" inkscape:groupmode="layer" inkscape:label="+−−− · XR₁₂⁻¹" aria-label="+−−− → XR₁₂⁻¹" data-time-record="+−−−">
+    <g transform="translate(640 117) scale(1.06)" id="branch-8-lines" inkscape:groupmode="layer" inkscape:label="融合线">
+      <path d="M213 106 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 1" id="path203"/>
+      <path d="M213 169 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 2" id="path204"/>
+      <path d="M213 232 H526" fill="none" stroke="#CDD3D5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" inkscape:label="测量层分隔线 3" id="path205"/>
+      <path d="M340 48 C340 74 398 74 398 48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 4" id="path206"/>
+      <path d="M224 48 V106 C224 131 340 131 340 106 C340 81 398 81 398 106 V232 Q398 276 369 303 Q340 276 340 232 C340 207 282 207 282 232 Q282 276 253 303" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 5" id="path207"/>
+      <path d="M253 303 Q224 275 224 232 V169 C224 144 340 144 340 169 C340 194 282 194 282 169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 6" id="path208"/>
+      <path d="M282 113 V158" fill="none" stroke="white" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" inkscape:label="交叉处留白 7" id="path209"/>
+      <path d="M282 48 V169" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 8" id="path210"/>
+      <path d="M456 48 V232 Q456 276 485 303 Q514 276 514 232 V48" fill="none" stroke="#202B32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" inkscape:label="融合路径 9" id="path211"/>
+      <path d="M253 303 Q369 373 485 303" fill="none" stroke="#913965" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" inkscape:label="初态连接线 10" id="path212"/>
+      <path d="M340 48 C339.529 48.967 339.277 49.933 338.921 50.900 C338.564 51.867 338.007 52.833 337.219 53.800 C336.431 54.767 335.479 55.733 334.961 56.700 C334.443 57.667 334.445 58.633 334.710 59.600 C334.975 60.567 335.376 61.533 335.121 62.500 C334.865 63.467 333.885 64.433 332.719 65.400 C331.552 66.367 330.374 67.333 330.110 68.300 C329.846 69.267 330.540 70.233 331.440 71.200 C332.341 72.167 333.241 73.133 333.185 74.100 C333.128 75.067 332.100 76.033 331.000 77.000 C329.900 77.967 328.946 78.933 329.037 79.900 C329.128 80.867 330.249 81.833 331.440 82.800 C332.632 83.767 333.688 84.733 333.852 85.700 C334.016 86.667 333.331 87.633 332.719 88.600 C332.106 89.567 331.740 90.533 332.151 91.500 C332.562 92.467 333.682 93.433 334.710 94.400 C335.737 95.367 336.546 96.333 336.867 97.300 C337.189 98.267 337.110 99.233 337.219 100.200 C337.327 101.167 337.690 102.133 338.264 103.100 C338.838 104.067 339.529 105.033 340.000 106.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="34" inkscape:label="(34) fermion channel" id="path213"/>
+      <path d="M224 106 C223.529 107.050 223.277 108.100 222.921 109.150 C222.564 110.200 222.007 111.250 221.219 112.300 C220.431 113.350 219.479 114.400 218.961 115.450 C218.443 116.500 218.445 117.550 218.710 118.600 C218.975 119.650 219.376 120.700 219.121 121.750 C218.865 122.800 217.885 123.850 216.719 124.900 C215.552 125.950 214.374 127.000 214.110 128.050 C213.846 129.100 214.540 130.150 215.440 131.200 C216.341 132.250 217.241 133.300 217.185 134.350 C217.128 135.400 216.100 136.450 215.000 137.500 C213.900 138.550 212.946 139.600 213.037 140.650 C213.128 141.700 214.249 142.750 215.440 143.800 C216.632 144.850 217.688 145.900 217.852 146.950 C218.016 148.000 217.331 149.050 216.719 150.100 C216.106 151.150 215.740 152.200 216.151 153.250 C216.562 154.300 217.682 155.350 218.710 156.400 C219.737 157.450 220.546 158.500 220.867 159.550 C221.189 160.600 221.110 161.650 221.219 162.700 C221.327 163.750 221.690 164.800 222.264 165.850 C222.838 166.900 223.529 167.950 224.000 169.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="13" inkscape:label="(13) fermion channel" id="path214"/>
+      <path d="M282 169 C281.529 170.050 281.277 171.100 280.921 172.150 C280.564 173.200 280.007 174.250 279.219 175.300 C278.431 176.350 277.479 177.400 276.961 178.450 C276.443 179.500 276.445 180.550 276.710 181.600 C276.975 182.650 277.376 183.700 277.121 184.750 C276.865 185.800 275.885 186.850 274.719 187.900 C273.552 188.950 272.374 190.000 272.110 191.050 C271.846 192.100 272.540 193.150 273.440 194.200 C274.341 195.250 275.241 196.300 275.185 197.350 C275.128 198.400 274.100 199.450 273.000 200.500 C271.900 201.550 270.946 202.600 271.037 203.650 C271.128 204.700 272.249 205.750 273.440 206.800 C274.632 207.850 275.688 208.900 275.852 209.950 C276.016 211.000 275.331 212.050 274.719 213.100 C274.106 214.150 273.740 215.200 274.151 216.250 C274.562 217.300 275.682 218.350 276.710 219.400 C277.737 220.450 278.546 221.500 278.867 222.550 C279.189 223.600 279.110 224.650 279.219 225.700 C279.327 226.750 279.690 227.800 280.264 228.850 C280.838 229.900 281.529 230.950 282.000 232.000" fill="none" stroke="#963D4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-fermion-pair="23" inkscape:label="(23) fermion channel" id="path215"/>
+    </g>
+    <g id="branch-8-gammas" inkscape:groupmode="layer" inkscape:label="γ 端点标签">
+      <text x="877.44" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₁" id="text215">γ₁</text>
+      <text x="938.9200000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₂" id="text216">γ₂</text>
+      <text x="1000.4000000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₃" id="text217">γ₃</text>
+      <text x="1061.88" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₄" id="text218">γ₄</text>
+      <text x="1123.3600000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₅" id="text219">γ₅</text>
+      <text x="1184.8400000000001" y="156" font-size="16" fill="#4C5A61" text-anchor="middle" inkscape:label="γ₆" id="text220">γ₆</text>
+    </g>
+    <g id="branch-8-steps" inkscape:groupmode="layer" inkscape:label="逐步投影">
+      <g transform="translate(789 204)" aria-label="Parity projector (34), outcome −" inkscape:label="Π (34) −" id="g223">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text221">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text222">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text223">−</text>
+      </g>
+      <g transform="translate(789 272)" aria-label="Parity projector (13), outcome −" inkscape:label="Π (13) −" id="g226">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text224">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text225">(13)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text226">−</text>
+      </g>
+      <g transform="translate(789 339)" aria-label="Parity projector (23), outcome −" inkscape:label="Π (23) −" id="g229">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text227">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text228">(23)</text>
+        <text x="24" y="5" font-size="18" fill="#963D4D" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text229">−</text>
+      </g>
+      <g transform="translate(789 410)" aria-label="Parity projector (34), outcome +" inkscape:label="Π (34) +" id="g232">
+        <text x="0" y="0" font-size="29" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="Π" id="text230">Π</text>
+        <text x="24" y="-12" font-size="16" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="测量端点" id="text231">(34)</text>
+        <text x="24" y="5" font-size="18" fill="#202B32" text-anchor="start" font-family="DejaVu Serif, serif" inkscape:label="宇称结果" id="text232">+</text>
+      </g>
+    </g>
+    <text id="branch-8-gate" inkscape:label="XR₁₂⁻¹" data-latex="XR_{12}^{-1}" aria-label="XR₁₂⁻¹" transform="translate(993.807 507)" fill="#202B32" font-family="DejaVu Serif, serif" font-size="27" x="0" y="0"><tspan x="1" y="0" font-size="27" font-style="italic">X</tspan><tspan x="25" y="0" font-size="27" font-style="italic">R</tspan><tspan x="46" y="7.4" font-size="18">12</tspan><tspan x="48.5" y="-11" font-size="18">−1</tspan></text>
+  </g>
+</svg>

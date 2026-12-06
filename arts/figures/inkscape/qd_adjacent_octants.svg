@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns="http://www.w3.org/2000/svg" width="88mm" height="95.5mm" viewBox="0 0 352 382">
+  <title>Single quantum-dot correction on a quarter of the coupling sphere</title>
+  <desc>The normalized vector (t1,t2,epsilon_d) follows +epsilon_d to gamma1 to -epsilon_d to gamma2 and back to +epsilon_d. The two amber dots depict opposite settings of the same quantum-dot level. Arrows show the closed outer boundary of two adjacent octants. The equatorial seam is only a grid line. The meridians are orthogonal, subtending pi steradians. In the ideal adiabatic model this loop implements the logical Z up to phase.</desc>
+  <defs>
+    <radialGradient id="porcelain" cx=".32" cy=".22" r=".85">
+      <stop offset="0" stop-color="#FFFFFF" />
+      <stop offset="0.44" stop-color="#F4F4F3" />
+      <stop offset="0.78" stop-color="#DBE1E5" />
+      <stop offset="1" stop-color="#B5C0CC" />
+    </radialGradient>
+    <radialGradient id="amber" cx=".31" cy=".25" r=".78">
+      <stop offset="0" stop-color="#FFEDB0" />
+      <stop offset="0.27" stop-color="#FFD074" />
+      <stop offset="0.55" stop-color="#E6A64D" />
+      <stop offset="0.83" stop-color="#B67230" />
+      <stop offset="1" stop-color="#8B501F" />
+    </radialGradient>
+    <radialGradient id="indigo" cx=".30" cy=".24" r=".79">
+      <stop offset="0" stop-color="#E4EFFA" />
+      <stop offset="0.26" stop-color="#A0B5D2" />
+      <stop offset="0.57" stop-color="#7284A5" />
+      <stop offset="0.85" stop-color="#4F607B" />
+      <stop offset="1" stop-color="#38475E" />
+    </radialGradient>
+  </defs>
+  <g id="paper" inkscape:groupmode="layer" inkscape:label="画布">
+    <rect x="0" y="0" width="352" height="382" fill="white" />
+  </g>
+  <g id="shell" inkscape:groupmode="layer" inkscape:label="球面底色">
+    <circle cx="171.0" cy="191.0" r="152" fill="url(#porcelain)" stroke="#85949E" stroke-width="0.93" />
+  </g>
+  <g id="grid-back" inkscape:groupmode="layer" inkscape:label="网格 · 背面" stroke="#768A98" stroke-width=".52" stroke-opacity=".24" fill="none" stroke-linecap="round" stroke-dasharray="1.1 2.5">
+    <path d="M203.5361,318.7422 C178.4732,315.8346 146.4742,313.9106 121.6202,313.8169 C96.7661,313.7231 83.6138,315.4768 87.9509,318.3061" inkscape:label="纬线 -60°" />
+    <path d="M237.9154,327.4783 C242.6672,325.1485 229.1500,321.7136 203.5361,318.7422" inkscape:label="纬线 -60°" />
+    <path d="M236.5982,261.1167 C195.2225,256.3168 142.7333,253.0442 100.3996,252.6251 C58.0658,252.2059 32.9079,254.7098 35.1200,259.1221" inkscape:label="纬线 -30°" />
+    <path d="M297.5652,275.1739 C300.2272,271.1713 276.8947,265.7915 236.5982,261.1167" inkscape:label="纬线 -30°" />
+    <path d="M252.0834,184.7036 C205.4691,179.2959 146.5317,175.5561 98.1537,174.9362 C49.7757,174.3163 19.5775,176.9140 19.2835,181.7206" inkscape:label="纬线 0°" />
+    <path d="M322.7165,200.2794 C322.9954,195.7198 296.3015,189.8334 252.0834,184.7036" inkscape:label="纬线 0°" />
+    <path d="M245.8423,109.9776 C206.4763,105.4107 156.8747,102.2084 115.4673,101.5605 C74.0599,100.9126 47.0353,102.9159 44.4348,106.8261" inkscape:label="纬线 30°" />
+    <path d="M306.8800,122.8779 C304.9391,119.0064 282.1470,114.1893 245.8423,109.9776" inkscape:label="纬线 30°" />
+    <path d="M219.5473,56.9615 C197.9778,54.4592 170.9962,52.6571 147.7442,52.1658 C124.4922,51.6744 108.0862,52.5597 104.0846,54.5217" inkscape:label="纬线 60°" />
+    <path d="M254.0491,63.6939 C250.8178,61.5859 238.2199,59.1277 219.5473,56.9615" inkscape:label="纬线 60°" />
+    <path d="M161.7559,342.1392 C158.9768,342.3550 156.2159,342.3043 153.4840,341.9874" inkscape:label="经线 0°" />
+    <path d="M161.7559,342.1392 C161.5783,342.5144 161.4124,342.6974 161.2589,342.6875" inkscape:label="经线 30°" />
+    <path d="M161.7559,342.1392 C164.0778,342.6671 166.4133,342.9488 168.7538,342.9834" inkscape:label="经线 60°" />
+    <path d="M161.7559,342.1392 C168.7538,342.9510 175.7813,343.0863 182.7679,342.5438" inkscape:label="经线 90°" />
+    <path d="M161.7559,342.1392 C223.7965,346.1233 281.8807,312.0164 308.3814,256.0412" inkscape:label="经线 120°" />
+    <path d="M161.7559,342.1392 C231.1604,343.1649 292.7772,284.5399 303.9174,206.8804 C315.0576,129.2209 272.0533,58.0962 204.6984,42.7825" inkscape:label="经线 150°" />
+    <path d="M161.7559,342.1392 C204.9180,338.7875 244.3695,272.9970 251.5013,192.4771 C258.6332,111.9573 230.9452,44.9348 188.5160,40.0126" inkscape:label="经线 180°" />
+    <path d="M161.7559,342.1392 C165.0230,335.2384 171.6075,265.8483 176.6938,184.7178 C181.7801,103.5873 183.5641,39.4937 180.7411,39.3125" inkscape:label="经线 210°" />
+    <path d="M161.7559,342.1392 C124.1659,333.5928 97.0507,263.3440 100.1172,182.4485 C103.1836,101.5531 135.3535,38.4566 173.2462,39.0166" inkscape:label="经线 240°" />
+    <path d="M161.7559,342.1392 C94.9972,334.3945 43.0983,267.5771 42.4392,188.5244 C41.7800,109.4717 92.5811,44.6319 159.2321,39.4562" inkscape:label="经线 270°" />
+    <path d="M161.7559,342.1392 C111.4782,338.9104 65.9915,311.0394 40.3226,267.7333 C14.6536,224.4273 12.1425,171.3212 33.6186,125.9588" inkscape:label="经线 300°" />
+    <path d="M161.7559,342.1392 C153.4999,342.0171 145.3138,341.0391 137.3016,339.2175" inkscape:label="经线 330°" />
+  </g>
+  <g id="grid-front" inkscape:groupmode="layer" inkscape:label="网格 · 正面" stroke="#596F7D" stroke-width=".69" stroke-opacity=".46" fill="none" stroke-linecap="round">
+    <path d="M87.9509,318.3061 C93.4295,321.8801 125.1334,326.2109 162.5900,328.5018 C200.0467,330.7928 232.0420,330.3580 237.9154,327.4783" inkscape:label="纬线 -60°" />
+    <path d="M35.1200,259.1221 C38.2825,265.4301 95.6922,273.7405 165.6776,278.0210 C235.6629,282.3015 293.6575,281.0496 297.5652,275.1739" inkscape:label="纬线 -30°" />
+    <path d="M19.2835,181.7206 C18.8368,189.0235 86.4005,199.0981 170.1912,204.2230 C253.9820,209.3478 322.2698,207.5822 322.7165,200.2794" inkscape:label="纬线 0°" />
+    <path d="M44.4348,106.8261 C41.7253,110.9001 65.9418,116.3940 107.4190,121.1151 C148.8963,125.8361 200.8805,129.0156 242.6239,129.3845 C284.3673,129.7535 309.0728,127.2518 306.8800,122.8779" inkscape:label="纬线 30°" />
+    <path d="M104.0846,54.5217 C99.4010,56.8181 112.4650,60.1919 137.4560,63.1399 C162.4469,66.0880 194.7123,68.0614 219.8762,68.1810 C245.0402,68.3005 258.4180,66.5440 254.0491,63.6939" inkscape:label="纬线 60°" />
+    <path d="M153.4840,341.9874 C111.0548,337.0652 83.3668,270.0427 90.4987,189.5229 C97.6305,109.0030 137.0820,43.2125 180.2441,39.8608" inkscape:label="经线 0°" />
+    <path d="M161.2589,342.6875 C158.4359,342.5063 160.2199,278.4127 165.3062,197.2822 C170.3925,116.1517 176.9770,46.7616 180.2441,39.8608" inkscape:label="经线 30°" />
+    <path d="M168.7538,342.9834 C206.6465,343.5434 238.8164,280.4469 241.8828,199.5515 C244.9493,118.6560 217.8341,48.4072 180.2441,39.8608" inkscape:label="经线 60°" />
+    <path d="M182.7679,342.5438 C249.4189,337.3681 300.2200,272.5283 299.5608,193.4756 C298.9017,114.4229 247.0028,47.6055 180.2441,39.8608" inkscape:label="经线 90°" />
+    <path d="M308.3814,256.0412 C329.8575,210.6788 327.3464,157.5727 301.6774,114.2667 C276.0085,70.9606 230.5218,43.0896 180.2441,39.8608" inkscape:label="经线 120°" />
+    <path d="M204.6984,42.7825 C196.6862,40.9609 188.5001,39.9829 180.2441,39.8608" inkscape:label="经线 150°" />
+    <path d="M188.5160,40.0126 C185.7841,39.6957 183.0232,39.6450 180.2441,39.8608" inkscape:label="经线 180°" />
+    <path d="M180.7411,39.3125 C180.5876,39.3026 180.4217,39.4856 180.2441,39.8608" inkscape:label="经线 210°" />
+    <path d="M173.2462,39.0166 C175.5867,39.0512 177.9222,39.3329 180.2441,39.8608" inkscape:label="经线 240°" />
+    <path d="M159.2321,39.4562 C166.2187,38.9137 173.2462,39.0490 180.2441,39.8608" inkscape:label="经线 270°" />
+    <path d="M33.6186,125.9588 C60.1193,69.9836 118.2035,35.8767 180.2441,39.8608" inkscape:label="经线 300°" />
+    <path d="M137.3016,339.2175 C69.9467,323.9038 26.9424,252.7791 38.0826,175.1196 C49.2228,97.4601 110.8396,38.8351 180.2441,39.8608" inkscape:label="经线 330°" />
+  </g>
+  <g id="cycle" inkscape:groupmode="layer" inkscape:label="闭合轨迹 · 四段">
+    <g id="leg-1" inkscape:label="QD(+εd) → γ₁">
+      <path d="M180.2441,39.8608 C135.4630,43.3382 95.0220,113.8245 89.9166,197.2964" fill="none" stroke="#00695F" stroke-width="2.65" stroke-linecap="round" inkscape:label="轨迹" />
+      <polygon points="114.42,99.51 115.25,88.79 122.35,92.26" fill="#00695F" inkscape:label="方向箭头" />
+    </g>
+    <g id="leg-2" inkscape:label="γ₁ → QD(−εd)">
+      <path d="M89.9166,197.2964 C85.1786,274.7632 112.6301,337.2479 153.4840,341.9874" fill="none" stroke="#00695F" stroke-width="2.65" stroke-linecap="round" inkscape:label="轨迹" />
+      <path d="M153.4840,341.9874 C156.2159,342.3043 158.9768,342.3550 161.7559,342.1392" fill="none" stroke="#4A827C" stroke-width="2.3" stroke-linecap="round" inkscape:label="轨迹 · 背面" />
+      <polygon points="102.63,292.19 95.28,284.35 102.62,281.44" fill="#00695F" inkscape:label="方向箭头" />
+    </g>
+    <g id="leg-3" inkscape:label="QD(−εd) → γ₂">
+      <path d="M161.7559,342.1392 C168.7538,342.9510 175.7813,343.0863 182.7679,342.5438" fill="none" stroke="#4A827C" stroke-width="2.3" stroke-linecap="round" inkscape:label="轨迹 · 背面" />
+      <path d="M182.7679,342.5438 C245.4266,337.6781 294.7101,279.8465 299.2343,205.8765" fill="none" stroke="#00695F" stroke-width="2.65" stroke-linecap="round" inkscape:label="轨迹" />
+      <polygon points="265.30,297.11 262.11,307.38 255.95,302.43" fill="#00695F" inkscape:label="方向箭头" />
+    </g>
+    <g id="leg-4" inkscape:label="γ₂ → QD(+εd)">
+      <path d="M299.2343,205.8765 C304.3397,122.4046 251.0659,48.0769 180.2441,39.8608" fill="none" stroke="#00695F" stroke-width="2.65" stroke-linecap="round" inkscape:label="轨迹" />
+      <polygon points="275.70,106.12 284.19,112.71 277.40,116.74" fill="#00695F" inkscape:label="方向箭头" />
+    </g>
+  </g>
+  <g id="landmarks" inkscape:groupmode="layer" inkscape:label="节点">
+    <g inkscape:label="QD(+εd)">
+      <circle cx="180.24406717445206" cy="39.860837686352" r="7.3" fill="white" opacity=".94" />
+      <circle cx="180.24406717445206" cy="39.860837686352" r="6.7" fill="url(#amber)" stroke="#97642C" stroke-width="0.7" />
+    </g>
+    <g inkscape:label="QD(−εd)">
+      <circle cx="161.75593282554794" cy="342.139162313648" r="7.3" fill="white" opacity=".94" />
+      <circle cx="161.75593282554794" cy="342.139162313648" r="6.7" fill="url(#amber)" stroke="#97642C" stroke-width="0.7" />
+    </g>
+    <g inkscape:label="γ₁">
+      <circle cx="89.91664977034385" cy="197.29638769950998" r="6.6" fill="white" opacity=".94" />
+      <circle cx="89.91664977034385" cy="197.29638769950998" r="6.0" fill="url(#indigo)" stroke="#445670" stroke-width="0.7" />
+    </g>
+    <g inkscape:label="γ₂">
+      <circle cx="299.234307178731" cy="205.87646184636031" r="6.6" fill="white" opacity=".94" />
+      <circle cx="299.234307178731" cy="205.87646184636031" r="6.0" fill="url(#indigo)" stroke="#445670" stroke-width="0.7" />
+    </g>
+  </g>
+  <g id="labels" inkscape:groupmode="layer" inkscape:label="文字标签">
+    <text x="79.91664977034385" y="213.29638769950998" text-anchor="end" fill="#223346" font-family="DejaVu Serif" font-style="italic" font-size="18.5">γ₁</text>
+    <text x="325.234307178731" y="221.87646184636031" text-anchor="start" fill="#223346" font-family="DejaVu Serif" font-style="italic" font-size="18.5">γ₂</text>
+    <text x="181.24406717445206" y="22.860837686352" text-anchor="middle" fill="#253744" font-family="DejaVu Serif" font-style="normal" font-size="13.5"><tspan font-family="DejaVu Sans" font-weight="600">QD</tspan><tspan dx="2.4">(+</tspan><tspan font-style="italic">ε</tspan><tspan font-size="9.4" dy="2.3" font-style="italic">d</tspan><tspan dy="-2.3">)</tspan></text>
+    <text x="160.75593282554794" y="370.139162313648" text-anchor="middle" fill="#253744" font-family="DejaVu Serif" font-style="normal" font-size="13.5"><tspan font-family="DejaVu Sans" font-weight="600">QD</tspan><tspan dx="2.4">(−</tspan><tspan font-style="italic">ε</tspan><tspan font-size="9.4" dy="2.3" font-style="italic">d</tspan><tspan dy="-2.3">)</tspan></text>
+  </g>
+</svg>

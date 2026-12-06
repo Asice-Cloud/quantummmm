@@ -1,12 +1,10 @@
-# 模型依据与误差
+# 固定轴子群与横向漂移的模型依据
 
-当前研究见[固定轴标定点附近的三段动力学](../dynamic/research/fixed_E_ratio_dynamics.md)，参考点的构造见[固定轴相位推导](../dynamic/theory/phase_control_derivation.md)。本目录保留两篇配套文档：
+在 PRB 111 的三段路径上，弱耦合投影给出低能传播矩阵 $D_1,D_2,D_3$。在共同校准标架中，固定轴传播属于 $U(1)$ 子群。正文从 $D_2$ 求出比值漂移在段末产生的横向旋转。[固定轴子群与段末漂移](../dynamic/research/su2_drift_geometry.md)
 
-| 文档 | 用途 |
+| 文档 | 内容 |
 |---|---|
-| [模型与低能投影](dynamics.md) | 两个低能态、平行输运基底、弱耦合投影和几何返回 |
-| [误差与适用范围](error_bounds.md) | 常 $\delta$ 波形的辅助条件和完整矩阵误差检查 |
+| [低能模型](dynamics.md) | 平行输运基底、弱耦合投影及三段传播如何接回完整编织 |
+| [误差与适用范围](error_bounds.md) | 辅助能隙、控制速度、完整模型的泄漏和逻辑误差、比值漂移的一阶余项 |
 
-[平行输运与投影图说明](figures/parallel_transport/README.md) · [原模型记录](../model.md) · [论文库](../arts/README.md)
-
-`code/`、`data/` 及结果图保存既有计算。当前结论以正文的指定协议和误差文档的证据范围为准。
+[平行输运与投影图](figures/parallel_transport/README.md) · [原模型](../model.md) · [文献来源](../arts/README.md)

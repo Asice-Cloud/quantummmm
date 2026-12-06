@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage{xcolor}
+\definecolor{fermion}{HTML}{963D4D}
+\definecolor{figureink}{HTML}{202B32}
+\pagestyle{empty}
+
+\newcommand{\Odd}{\textcolor{fermion}{-}}
+\newcommand{\ForwardGate}{R_{12}}
+\newcommand{\InverseGate}{R_{12}^{-1}}
+\newcommand{\ForwardProduct}{\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{+}^{(23)}\,\Pi_{+}^{(34)}}
+\newcommand{\InverseProduct}{\Pi_{+}^{(34)}\,\Pi_{+}^{(13)}\,\Pi_{\Odd}^{(23)}\,\Pi_{+}^{(34)}}
+
+\begin{document}
+\color{figureink}
+\[
+  \begin{array}{r@{\quad}c@{\quad}l}
+    \ForwardProduct & \longrightarrow & \ForwardGate \\[1ex]
+    \InverseProduct & \longrightarrow & \InverseGate
+  \end{array}
+\]
+\end{document}
